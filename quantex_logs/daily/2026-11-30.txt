@@ -1,0 +1,59 @@
+============================================================
+QUANTEX PRO SCANNER — 2026-11-30 at 09:48 AM IST
+Regime: BULLISH (risk-on) | VIX: 16.06 | Min Score: 60
+Qualified: 18 stocks | Top 10 below
+============================================================
+
+1. BALKRISIND -- Score: 76/100
+   Entry: 2429.90 | SL: 2332.04 | T1: 2576.69 | T2: 2695.14 | RR: 1:1.5
+   Tr:20 Mo:15 Vo:15 PA:8 RS:8 SM:10 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 35 (Strong Trend), ADX Rising, RSI 67 (Power Zone), MACD Bullish, Vol Above Avg 1.6x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Institutional Accumulation, Delivery 59% (Solid)
+
+2. HAL -- Score: 69/100
+   Entry: 5273.00 | SL: 5070.06 | T1: 5678.87 | T2: 5881.81 | RR: 1:2.0
+   Tr:10 Mo:18 Vo:17 PA:8 RS:6 SM:10 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, ADX Rising, RSI 69 (Power Zone), MACD Fresh Crossover, Vol Surge 2.5x, Strong Delivery (Close near High), 20-Day Breakout, Sector Top 3: DEFENCE, Institutional Accumulation, Delivery 43%
+
+3. SOBHA -- Score: 67/100
+   Entry: 1358.50 | SL: 1286.73 | T1: 1466.16 | T2: 1537.93 | RR: 1:1.5
+   Tr:16 Mo:15 Vo:17 PA:8 RS:8 SM:3 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, ADX 34 (Strong Trend), ADX Rising, RSI 67 (Power Zone), MACD Bullish, Vol Surge 4.3x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Delivery 44%
+
+4. OBEROIRLTY -- Score: 66/100
+   Entry: 1955.00 | SL: 1876.17 | T1: 2073.24 | T2: 2152.07 | RR: 1:1.5
+   Tr:16 Mo:10 Vo:12 PA:13 RS:8 SM:7 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, ADX 37 (Strong Trend), ADX Rising, MACD Bullish, Strong Delivery (Close near High), 20-Day Breakout, Marubozu, Strong RS vs Nifty, Consistent Buying, Delivery 48%
+
+5. LTTS -- Score: 66/100
+   Entry: 4434.80 | SL: 4234.33 | T1: 4735.51 | T2: 5191.13 | RR: 1:1.5
+   Tr:16 Mo:11 Vo:17 PA:13 RS:6 SM:3 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, ADX 42 (Strong Trend), RSI 68 (Power Zone), Vol Surge 2.5x, Strong Delivery (Close near High), 20-Day Breakout, Marubozu, Sector Top 3: IT, Delivery 41%
+
+6. LUPIN -- Score: 66/100
+   Entry: 2106.90 | SL: 2038.67 | T1: 2209.25 | T2: 2284.60 | RR: 1:1.5
+   Tr:14 Mo:15 Vo:17 PA:8 RS:2 SM:10 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX Rising, RSI 66 (Power Zone), MACD Bullish, Vol Surge 2.6x, Strong Delivery (Close near High), 20-Day Breakout, Institutional Accumulation, Delivery 58% (Solid)
+
+7. SBILIFE -- Score: 65/100
+   Entry: 1880.30 | SL: 1818.65 | T1: 2003.60 | T2: 2065.24 | RR: 1:2.0
+   Tr:16 Mo:15 Vo:12 PA:8 RS:5 SM:9 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, ADX 40 (Strong Trend), ADX Rising, RSI 69 (Power Zone), MACD Bullish, Strong Delivery (Close near High), 20-Day Breakout, Outperforming Nifty, Consistent Buying, Delivery 58% (Solid)
+
+8. IDEAFORGE -- Score: 65/100
+   Entry: 827.00 | SL: 771.63 | T1: 937.74 | T2: 993.11 | RR: 1:2.0
+   Tr:8 Mo:10 Vo:17 PA:8 RS:12 SM:10 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, ADX Rising, MACD Bullish, Vol Surge 2.9x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: DEFENCE, Institutional Accumulation, Delivery 43%
+
+9. DMART -- Score: 65/100
+   Entry: 3603.00 | SL: 3488.45 | T1: 3832.09 | T2: 3946.64 | RR: 1:2.0
+   Tr:12 Mo:15 Vo:15 PA:9 RS:4 SM:10 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, ADX 23 (Trending), RSI 62 (Power Zone), MACD Bullish, Vol Above Avg 1.7x, Strong Delivery (Close near High), Near Breakout, Morning Star, Institutional Accumulation, Delivery 50% (Solid)
+
+10. INFY -- Score: 64/100
+   Entry: 1189.60 | SL: 1134.63 | T1: 1299.55 | T2: 1354.52 | RR: 1:2.0
+   Tr:14 Mo:18 Vo:12 PA:4 RS:6 SM:10 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX Rising, RSI 61 (Power Zone), MACD Fresh Crossover, Strong Delivery (Close near High), Near Breakout, Sector Top 3: IT, Institutional Accumulation, Delivery 50% (Solid)
+
+
+────────────────────────────────────────────────────────────
+
