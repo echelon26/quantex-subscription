@@ -1,31 +1,5 @@
 [
   {
-    "date": "Mon, 27 Jul 2026",
-    "fear_greed": 50.0,
-    "fear_greed_prev": null,
-    "fear_greed_label": "Neutral",
-    "gift_nifty": 23767.45,
-    "nifty": 23767.45,
-    "sensex": 76059.77,
-    "bank_nifty": 56693.5,
-    "vix": 14.03,
-    "top_gainers": [
-      "ACE",
-      "KPITTECH",
-      "PVRINOX",
-      "RRKABEL",
-      "ATUL"
-    ],
-    "top_losers": [
-      "GODIGIT",
-      "MOTILALOFS",
-      "SYRMA",
-      "ACUTAAS",
-      "CEMPRO"
-    ],
-    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-07-27.pdf"
-  },
-  {
     "date": "Tue, 28 Jul 2026",
     "fear_greed": 56.9,
     "fear_greed_prev": null,
@@ -2338,5 +2312,31 @@
       "MRPL"
     ],
     "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-11-27.pdf"
+  },
+  {
+    "date": "Mon, 30 Nov 2026",
+    "fear_greed": 83.9,
+    "fear_greed_prev": null,
+    "fear_greed_label": "Extreme Greed",
+    "gift_nifty": 25607.2,
+    "nifty": 25607.2,
+    "sensex": 83339.26,
+    "bank_nifty": 63040.9,
+    "vix": 16.55,
+    "top_gainers": [
+      "BEML",
+      "AEGISLOG",
+      "SOLARINDS",
+      "ANGELONE",
+      "HFCL"
+    ],
+    "top_losers": [
+      "JWL",
+      "HYUNDAI",
+      "ENDURANCE",
+      "SHRIRAMFIN",
+      "HONASA"
+    ],
+    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-11-30.pdf"
   }
 ]
