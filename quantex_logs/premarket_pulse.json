@@ -1,31 +1,5 @@
 [
   {
-    "date": "Tue, 28 Jul 2026",
-    "fear_greed": 56.9,
-    "fear_greed_prev": null,
-    "fear_greed_label": "Neutral",
-    "gift_nifty": 23995.95,
-    "nifty": 23995.95,
-    "sensex": 76835.78,
-    "bank_nifty": 57087.2,
-    "vix": 14.03,
-    "top_gainers": [
-      "KFINTECH",
-      "RKFORGE",
-      "SAGILITY",
-      "LAURUSLABS",
-      "CONCOR"
-    ],
-    "top_losers": [
-      "SYRMA",
-      "CEMPRO",
-      "ZENTEC",
-      "NIACL",
-      "MRPL"
-    ],
-    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-07-28.pdf"
-  },
-  {
     "date": "Wed, 29 Jul 2026",
     "fear_greed": 60.1,
     "fear_greed_prev": null,
@@ -2338,5 +2312,31 @@
       "HONASA"
     ],
     "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-11-30.pdf"
+  },
+  {
+    "date": "Tue, 01 Dec 2026",
+    "fear_greed": 87.3,
+    "fear_greed_prev": null,
+    "fear_greed_label": "Extreme Greed",
+    "gift_nifty": 26150.55,
+    "nifty": 26150.55,
+    "sensex": 85021.02,
+    "bank_nifty": 64787.15,
+    "vix": 16.16,
+    "top_gainers": [
+      "BOSCHLTD",
+      "CUPID",
+      "ENRIN",
+      "GODFRYPHLP",
+      "URBANCO"
+    ],
+    "top_losers": [
+      "J&KBANK",
+      "CEMPRO",
+      "NAM-INDIA",
+      "KARURVYSYA",
+      "JWL"
+    ],
+    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-01.pdf"
   }
 ]
