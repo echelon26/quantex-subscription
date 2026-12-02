@@ -72219,5 +72219,151 @@
         "est_days_to_t1": 22.6
       }
     ]
+  },
+  {
+    "scan_date": "2026-12-02",
+    "scan_time": "2026-12-02T09:48:49.624568",
+    "market_regime": {
+      "regime": "bullish",
+      "min_score": 60,
+      "label": "BULLISH (risk-on)",
+      "nifty_above_50dma": true,
+      "vix": 16.135000228881836
+    },
+    "min_score_threshold": 60,
+    "total_qualified": 3,
+    "sector_rankings": {
+      "DEFENCE": 1,
+      "SILVER_ETF": 2,
+      "CONSUMER": 3,
+      "CHEMICALS": 4,
+      "GOLD_ETF": 5,
+      "POWER": 6,
+      "BANKING": 7,
+      "INDEX_ETF": 8,
+      "METALS": 9,
+      "INFRA": 10,
+      "RAILWAY": 11,
+      "FMCG": 12,
+      "PHARMA": 13,
+      "ELECTRICALS": 14,
+      "FINANCE": 15,
+      "REALTY": 16,
+      "AUTO": 17,
+      "ENERGY": 18,
+      "IT": 19
+    },
+    "top_10": [
+      {
+        "symbol": "TRENT",
+        "score": 77,
+        "breakdown": {
+          "Trend": 20,
+          "Momentum": 10,
+          "Volume": 17,
+          "Price Action": 8,
+          "Relative Strength": 12,
+          "Smart Money": 10,
+          "Multi-Timeframe": 0
+        },
+        "signals": [
+          "EMA Stacked Bullish",
+          "Supertrend Bullish",
+          "ADX 43 (Strong Trend)",
+          "ADX Rising",
+          "MACD Bullish",
+          "Vol Surge 2.5x",
+          "Strong Delivery (Close near High)",
+          "20-Day Breakout",
+          "Strong RS vs Nifty",
+          "Sector Top 3: CONSUMER",
+          "Institutional Accumulation",
+          "Delivery 52% (Solid)"
+        ],
+        "entry": 3434.0,
+        "sl": 3303.25,
+        "target1": 3630.13,
+        "target2": 3760.88,
+        "hold_period": "3-5 days",
+        "cmp": 3434.0,
+        "delivery_today": null,
+        "delivery_avg10": 52.36800000000001,
+        "target3": 3877.6,
+        "target_method": "52W High + Weekly R3 + Fib 2.0 + Fib 2.618",
+        "est_days_to_t1": 4.3
+      },
+      {
+        "symbol": "MTARTECH",
+        "score": 68,
+        "breakdown": {
+          "Trend": 18,
+          "Momentum": 15,
+          "Volume": 9,
+          "Price Action": 8,
+          "Relative Strength": 8,
+          "Smart Money": 10,
+          "Multi-Timeframe": 0
+        },
+        "signals": [
+          "EMA Stacked Bullish",
+          "Supertrend FLIP Bullish",
+          "ADX 26 (Strong Trend)",
+          "ADX Rising",
+          "RSI 65 (Power Zone)",
+          "MACD Bullish",
+          "Vol Surge 4.2x",
+          "20-Day Breakout",
+          "Strong RS vs Nifty",
+          "Institutional Accumulation",
+          "Delivery 50% (Solid)"
+        ],
+        "entry": 7078.5,
+        "sl": 6583.01,
+        "target1": 7821.74,
+        "target2": 8317.24,
+        "hold_period": "5-8 days",
+        "cmp": 7078.5,
+        "delivery_today": null,
+        "delivery_avg10": 50.406,
+        "target3": 8145.57,
+        "target_method": "Fib 2.618 + Vol Profile + Resistance (2x) + 52W High",
+        "est_days_to_t1": 7.5
+      },
+      {
+        "symbol": "METROPOLIS",
+        "score": 61,
+        "breakdown": {
+          "Trend": 20,
+          "Momentum": 10,
+          "Volume": 9,
+          "Price Action": 8,
+          "Relative Strength": 5,
+          "Smart Money": 9,
+          "Multi-Timeframe": 0
+        },
+        "signals": [
+          "EMA Stacked Bullish",
+          "Supertrend Bullish",
+          "ADX 36 (Strong Trend)",
+          "ADX Rising",
+          "MACD Bullish",
+          "Vol Surge 2.2x",
+          "20-Day Breakout",
+          "Outperforming Nifty",
+          "Consistent Buying",
+          "Delivery 54% (Solid)"
+        ],
+        "entry": 615.45,
+        "sl": 585.29,
+        "target1": 675.76,
+        "target2": 705.92,
+        "hold_period": "2-3 weeks",
+        "cmp": 615.45,
+        "delivery_today": null,
+        "delivery_avg10": 54.220000000000006,
+        "target_method": "R:R 1:2",
+        "est_days_to_t1": 16.2
+      }
+    ]
   }
 ]

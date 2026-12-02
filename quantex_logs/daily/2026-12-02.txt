@@ -1,0 +1,24 @@
+============================================================
+QUANTEX PRO SCANNER — 2026-12-02 at 09:48 AM IST
+Regime: BULLISH (risk-on) | VIX: 16.14 | Min Score: 60
+Qualified: 3 stocks | Top 10 below
+============================================================
+
+1. TRENT -- Score: 77/100
+   Entry: 3434.00 | SL: 3303.25 | T1: 3630.13 | T2: 3760.88 | RR: 1:1.5
+   Tr:20 Mo:10 Vo:17 PA:8 RS:12 SM:10 MTF:0
+   Hold: 3-5 days | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 43 (Strong Trend), ADX Rising, MACD Bullish, Vol Surge 2.5x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: CONSUMER, Institutional Accumulation, Delivery 52% (Solid)
+
+2. MTARTECH -- Score: 68/100
+   Entry: 7078.50 | SL: 6583.01 | T1: 7821.74 | T2: 8317.24 | RR: 1:1.5
+   Tr:18 Mo:15 Vo:9 PA:8 RS:8 SM:10 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, Supertrend FLIP Bullish, ADX 26 (Strong Trend), ADX Rising, RSI 65 (Power Zone), MACD Bullish, Vol Surge 4.2x, 20-Day Breakout, Strong RS vs Nifty, Institutional Accumulation, Delivery 50% (Solid)
+
+3. METROPOLIS -- Score: 61/100
+   Entry: 615.45 | SL: 585.29 | T1: 675.76 | T2: 705.92 | RR: 1:2.0
+   Tr:20 Mo:10 Vo:9 PA:8 RS:5 SM:9 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 36 (Strong Trend), ADX Rising, MACD Bullish, Vol Surge 2.2x, 20-Day Breakout, Outperforming Nifty, Consistent Buying, Delivery 54% (Solid)
+
+
+────────────────────────────────────────────────────────────
+
