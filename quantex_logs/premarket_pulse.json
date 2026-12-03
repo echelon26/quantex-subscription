@@ -1,31 +1,5 @@
 [
   {
-    "date": "Thu, 30 Jul 2026",
-    "fear_greed": 69.1,
-    "fear_greed_prev": null,
-    "fear_greed_label": "Greed",
-    "gift_nifty": 24250.2,
-    "nifty": 24250.2,
-    "sensex": 77654.6,
-    "bank_nifty": 57205.9,
-    "vix": 12.01,
-    "top_gainers": [
-      "PCBL",
-      "KAYNES",
-      "PARADEEP",
-      "FSL",
-      "AFFLE"
-    ],
-    "top_losers": [
-      "J&KBANK",
-      "PHOENIXLTD",
-      "PINELABS",
-      "HSCL",
-      "DATAPATTNS"
-    ],
-    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-07-30.pdf"
-  },
-  {
     "date": "Fri, 31 Jul 2026",
     "fear_greed": 71.6,
     "fear_greed_prev": null,
@@ -2338,5 +2312,31 @@
       "JWL"
     ],
     "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-02.pdf"
+  },
+  {
+    "date": "Thu, 03 Dec 2026",
+    "fear_greed": 84.9,
+    "fear_greed_prev": null,
+    "fear_greed_label": "Extreme Greed",
+    "gift_nifty": 25893.25,
+    "nifty": 25893.25,
+    "sensex": 84483.08,
+    "bank_nifty": 64168.05,
+    "vix": 15.77,
+    "top_gainers": [
+      "MTARTECH",
+      "HEGAM",
+      "AFCONS",
+      "TEJASNET",
+      "TATAINVEST"
+    ],
+    "top_losers": [
+      "TVSMOTOR",
+      "HEROMOTOCO",
+      "ADANIGREEN",
+      "ABSLAMC",
+      "RADICO"
+    ],
+    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-03.pdf"
   }
 ]
