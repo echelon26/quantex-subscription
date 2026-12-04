@@ -1,0 +1,59 @@
+============================================================
+QUANTEX PRO SCANNER — 2026-12-04 at 09:48 AM IST
+Regime: BULLISH (risk-on) | VIX: 15.09 | Min Score: 60
+Qualified: 13 stocks | Top 10 below
+============================================================
+
+1. FLUOROCHEM -- Score: 78/100
+   Entry: 5178.90 | SL: 4928.62 | T1: 5679.46 | T2: 5929.74 | RR: 1:2.0
+   Tr:16 Mo:18 Vo:17 PA:8 RS:12 SM:7 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX Rising, RSI 67 (Power Zone), MACD Fresh Crossover, Vol Surge 3.0x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: CHEMICALS, Consistent Buying, Delivery 48%
+
+2. CIPLA -- Score: 70/100
+   Entry: 1477.30 | SL: 1433.57 | T1: 1542.89 | T2: 1597.05 | RR: 1:1.5
+   Tr:20 Mo:15 Vo:8 PA:13 RS:5 SM:9 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 32 (Strong Trend), ADX Rising, RSI 67 (Power Zone), MACD Bullish, Strong Delivery (Close near High), 20-Day Breakout, Hammer, Outperforming Nifty, Consistent Buying, Delivery 59% (Solid)
+
+3. RBLBANK -- Score: 67/100
+   Entry: 409.00 | SL: 390.96 | T1: 436.07 | T2: 439.18 | RR: 1:1.5
+   Tr:16 Mo:15 Vo:17 PA:8 RS:8 SM:3 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 20 (Trending), ADX Rising, RSI 65 (Power Zone), MACD Bullish, Vol Surge 2.5x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Delivery 46%
+
+4. SUMICHEM -- Score: 66/100
+   Entry: 357.65 | SL: 339.30 | T1: 385.18 | T2: 389.28 | RR: 1:1.5
+   Tr:13 Mo:15 Vo:15 PA:4 RS:12 SM:7 MTF:0
+   Hold: 1-2 weeks | Signals: Supertrend Bullish, ADX 29 (Strong Trend), RSI 55 (Power Zone), MACD Bullish, Vol Above Avg 1.5x, Strong Delivery (Close near High), Near Breakout, Strong RS vs Nifty, Sector Top 3: CHEMICALS, Consistent Buying, Delivery 49%
+
+5. STARHEALTH -- Score: 66/100
+   Entry: 591.90 | SL: 564.41 | T1: 633.13 | T2: 660.62 | RR: 1:1.5
+   Tr:10 Mo:15 Vo:15 PA:13 RS:8 SM:5 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, ADX Rising, RSI 64 (Power Zone), MACD Bullish, Vol Above Avg 1.9x, Strong Delivery (Close near High), 20-Day Breakout, Bullish Engulfing, Strong RS vs Nifty, Delivery 58% (Solid)
+
+6. BANKBARODA -- Score: 65/100
+   Entry: 289.50 | SL: 278.22 | T1: 306.43 | T2: 317.71 | RR: 1:1.5
+   Tr:20 Mo:11 Vo:15 PA:9 RS:5 SM:5 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 39 (Strong Trend), RSI 69 (Power Zone), Vol Above Avg 1.6x, Strong Delivery (Close near High), Near Breakout, Bullish Engulfing, Outperforming Nifty, Delivery 53% (Solid)
+
+7. HINDUNILVR -- Score: 64/100
+   Entry: 2208.70 | SL: 2132.82 | T1: 2322.52 | T2: 2341.83 | RR: 1:1.5
+   Tr:16 Mo:10 Vo:12 PA:8 RS:8 SM:10 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, ADX 36 (Strong Trend), ADX Rising, MACD Bullish, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 61% (Strong Accumulation)
+
+8. PETRONET -- Score: 62/100
+   Entry: 342.50 | SL: 331.52 | T1: 365.74 | T2: 399.31 | RR: 1:2.1
+   Tr:20 Mo:6 Vo:8 PA:13 RS:8 SM:7 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 35 (Strong Trend), ADX Rising, Strong Delivery (Close near High), 20-Day Breakout, Morning Star, Strong RS vs Nifty, Delivery 65% (Strong Accumulation)
+
+9. BANKINDIA -- Score: 62/100
+   Entry: 169.02 | SL: 161.00 | T1: 185.06 | T2: 193.09 | RR: 1:2.0
+   Tr:16 Mo:10 Vo:17 PA:8 RS:8 SM:3 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, ADX 48 (Strong Trend), ADX Rising, MACD Bullish, Vol Surge 2.0x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Delivery 43%
+
+10. HDFCBANK -- Score: 61/100
+   Entry: 866.05 | SL: 836.37 | T1: 925.42 | T2: 955.10 | RR: 1:2.0
+   Tr:20 Mo:15 Vo:4 PA:9 RS:8 SM:5 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 51 (Strong Trend), ADX Rising, RSI 69 (Power Zone), MACD Bullish, Near Breakout, Bullish Engulfing, Morning Star, Strong RS vs Nifty, Delivery 57% (Solid)
+
+
+────────────────────────────────────────────────────────────
+
