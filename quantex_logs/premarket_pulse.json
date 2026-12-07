@@ -1,31 +1,5 @@
 [
   {
-    "date": "Mon, 03 Aug 2026",
-    "fear_greed": 73.6,
-    "fear_greed_prev": null,
-    "fear_greed_label": "Greed",
-    "gift_nifty": 24383.6,
-    "nifty": 24383.6,
-    "sensex": 78094.64,
-    "bank_nifty": 57264.85,
-    "vix": 11.76,
-    "top_gainers": [
-      "BAJFINANCE",
-      "HYUNDAI",
-      "NETWEB",
-      "BALKRISIND",
-      "CONCORDBIO"
-    ],
-    "top_losers": [
-      "APTUS",
-      "DEEPAKFERT",
-      "SAGILITY",
-      "SAPPHIRE",
-      "ABDL"
-    ],
-    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-08-03.pdf"
-  },
-  {
     "date": "Tue, 04 Aug 2026",
     "fear_greed": 73.5,
     "fear_greed_prev": null,
@@ -2338,5 +2312,31 @@
       "AFCONS"
     ],
     "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-04.pdf"
+  },
+  {
+    "date": "Mon, 07 Dec 2026",
+    "fear_greed": 81.8,
+    "fear_greed_prev": null,
+    "fear_greed_label": "Extreme Greed",
+    "gift_nifty": 25698.9,
+    "nifty": 25698.9,
+    "sensex": 83796.94,
+    "bank_nifty": 64118.75,
+    "vix": 15.06,
+    "top_gainers": [
+      "OLAELEC",
+      "TATACHEM",
+      "SWANCORP",
+      "GROWW",
+      "TMCV"
+    ],
+    "top_losers": [
+      "KAYNES",
+      "CUB",
+      "STLTECH",
+      "ENGINERSIN",
+      "BBOX"
+    ],
+    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-07.pdf"
   }
 ]
