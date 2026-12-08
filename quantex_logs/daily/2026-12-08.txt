@@ -1,0 +1,59 @@
+============================================================
+QUANTEX PRO SCANNER — 2026-12-08 at 09:48 AM IST
+Regime: BULLISH (risk-on) | VIX: 14.40 | Min Score: 60
+Qualified: 18 stocks | Top 10 below
+============================================================
+
+1. HCLTECH -- Score: 81/100
+   Entry: 1550.50 | SL: 1479.32 | T1: 1692.86 | T2: 1764.04 | RR: 1:2.0
+   Tr:18 Mo:18 Vo:15 PA:8 RS:12 SM:10 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 22 (Trending), ADX Rising, RSI 69 (Power Zone), MACD Fresh Crossover, Vol Above Avg 1.6x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: IT, Institutional Accumulation, Delivery 47%
+
+2. INFY -- Score: 71/100
+   Entry: 1238.20 | SL: 1181.78 | T1: 1322.83 | T2: 1379.25 | RR: 1:1.5
+   Tr:12 Mo:18 Vo:11 PA:8 RS:12 SM:10 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, ADX Rising, RSI 67 (Power Zone), MACD Fresh Crossover, Vol Above Avg 1.9x, 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: IT, Institutional Accumulation, Delivery 52% (Solid)
+
+3. TECHM -- Score: 71/100
+   Entry: 956.10 | SL: 911.60 | T1: 1045.11 | T2: 1089.61 | RR: 1:2.0
+   Tr:20 Mo:18 Vo:17 PA:4 RS:9 SM:3 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 30 (Strong Trend), ADX Rising, RSI 63 (Power Zone), MACD Fresh Crossover, Vol Surge 2.2x, Strong Delivery (Close near High), Near Breakout, Outperforming Nifty, Sector Top 3: IT, Delivery 48%
+
+4. ZENSARTECH -- Score: 70/100
+   Entry: 587.00 | SL: 557.22 | T1: 631.68 | T2: 661.46 | RR: 1:1.5
+   Tr:16 Mo:18 Vo:12 PA:8 RS:9 SM:7 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, ADX 34 (Strong Trend), ADX Rising, RSI 67 (Power Zone), MACD Fresh Crossover, Strong Delivery (Close near High), 20-Day Breakout, Outperforming Nifty, Sector Top 3: IT, Consistent Buying, Delivery 42%
+
+5. FORTIS -- Score: 69/100
+   Entry: 885.55 | SL: 844.86 | T1: 946.58 | T2: 968.23 | RR: 1:1.5
+   Tr:16 Mo:15 Vo:9 PA:8 RS:12 SM:9 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, ADX 26 (Strong Trend), ADX Rising, RSI 66 (Power Zone), MACD Bullish, Vol Surge 3.5x, 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: PHARMA, Consistent Buying, Delivery 50% (Solid)
+
+6. BHARATFORG -- Score: 66/100
+   Entry: 1966.20 | SL: 1872.83 | T1: 2106.25 | T2: 2199.62 | RR: 1:1.5
+   Tr:16 Mo:15 Vo:9 PA:8 RS:8 SM:10 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 25 (Trending), ADX Rising, RSI 69 (Power Zone), MACD Bullish, Vol Surge 6.3x, 20-Day Breakout, Strong RS vs Nifty, Institutional Accumulation, Delivery 52% (Solid)
+
+7. DRREDDY -- Score: 65/100
+   Entry: 1444.10 | SL: 1399.03 | T1: 1511.70 | T2: 1579.30 | RR: 1:1.5
+   Tr:20 Mo:11 Vo:8 PA:8 RS:9 SM:9 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 43 (Strong Trend), RSI 68 (Power Zone), 20-Day Breakout, Outperforming Nifty, Sector Top 3: PHARMA, Consistent Buying, Delivery 54% (Solid)
+
+8. BECTORFOOD -- Score: 65/100
+   Entry: 235.75 | SL: 221.62 | T1: 256.95 | T2: 259.53 | RR: 1:1.5
+   Tr:16 Mo:18 Vo:9 PA:4 RS:8 SM:10 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, ADX 27 (Strong Trend), ADX Rising, RSI 65 (Power Zone), MACD Fresh Crossover, Vol Surge 2.2x, Near Breakout, Strong RS vs Nifty, Institutional Accumulation, Delivery 46%
+
+9. COFORGE -- Score: 64/100
+   Entry: 2252.50 | SL: 2131.45 | T1: 2434.07 | T2: 2555.12 | RR: 1:1.5
+   Tr:12 Mo:18 Vo:4 PA:8 RS:12 SM:10 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, RSI 69 (Power Zone), MACD Fresh Crossover, 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: IT, Institutional Accumulation, Delivery 49%
+
+10. STARHEALTH -- Score: 64/100
+   Entry: 629.90 | SL: 600.18 | T1: 689.34 | T2: 719.06 | RR: 1:2.0
+   Tr:12 Mo:10 Vo:17 PA:8 RS:8 SM:9 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, ADX Rising, MACD Bullish, Vol Surge 3.5x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 57% (Solid)
+
+
+────────────────────────────────────────────────────────────
+
