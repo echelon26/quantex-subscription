@@ -1,0 +1,59 @@
+============================================================
+QUANTEX PRO SCANNER — 2026-12-09 at 09:48 AM IST
+Regime: BULLISH (risk-on) | VIX: 14.44 | Min Score: 60
+Qualified: 18 stocks | Top 10 below
+============================================================
+
+1. TECHM -- Score: 80/100
+   Entry: 968.50 | SL: 924.13 | T1: 1057.24 | T2: 1101.62 | RR: 1:2.0
+   Tr:20 Mo:18 Vo:12 PA:8 RS:12 SM:10 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 33 (Strong Trend), ADX Rising, RSI 65 (Power Zone), MACD Fresh Crossover, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: IT, Institutional Accumulation, Delivery 48%
+
+2. TATAELXSI -- Score: 80/100
+   Entry: 4170.30 | SL: 3951.25 | T1: 4498.88 | T2: 4717.93 | RR: 1:1.5
+   Tr:14 Mo:18 Vo:17 PA:13 RS:12 SM:6 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, ADX 25 (Trending), ADX Rising, RSI 66 (Power Zone), MACD Fresh Crossover, Vol Surge 3.7x, Strong Delivery (Close near High), 20-Day Breakout, Marubozu, Strong RS vs Nifty, Sector Top 3: IT, Institutional Accumulation, ⚠️ Delivery 29% (Algo/Short-Cover)
+
+3. KPITTECH -- Score: 75/100
+   Entry: 587.65 | SL: 556.56 | T1: 649.82 | T2: 680.91 | RR: 1:2.0
+   Tr:12 Mo:18 Vo:17 PA:8 RS:12 SM:8 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, ADX Rising, RSI 70 (Power Zone), MACD Fresh Crossover, Vol Surge 4.7x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: IT, Institutional Accumulation, Delivery 32% (Weak — mostly intraday)
+
+4. SASKEN -- Score: 74/100
+   Entry: 2180.90 | SL: 2028.98 | T1: 2408.79 | T2: 2560.71 | RR: 1:1.5
+   Tr:20 Mo:10 Vo:9 PA:13 RS:12 SM:10 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 30 (Strong Trend), ADX Rising, MACD Bullish, Vol Surge 2.2x, 20-Day Breakout, Bullish Engulfing, Strong RS vs Nifty, Sector Top 3: IT, Institutional Accumulation, Delivery 47%
+
+5. MAHABANK -- Score: 73/100
+   Entry: 105.74 | SL: 100.55 | T1: 113.52 | T2: 121.31 | RR: 1:1.5
+   Tr:20 Mo:13 Vo:17 PA:8 RS:8 SM:7 MTF:0
+   Hold: 3-5 days | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 41 (Strong Trend), ADX Rising, MACD Fresh Crossover, Vol Surge 2.4x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 46%
+
+6. ZENSARTECH -- Score: 73/100
+   Entry: 609.15 | SL: 577.98 | T1: 671.49 | T2: 702.66 | RR: 1:2.0
+   Tr:16 Mo:13 Vo:17 PA:8 RS:12 SM:7 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, ADX 38 (Strong Trend), ADX Rising, MACD Fresh Crossover, Vol Surge 3.2x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: IT, Consistent Buying, Delivery 43%
+
+7. HCLTECH -- Score: 72/100
+   Entry: 1598.10 | SL: 1525.31 | T1: 1707.29 | T2: 1726.19 | RR: 1:1.5
+   Tr:14 Mo:13 Vo:15 PA:8 RS:12 SM:10 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, ADX 25 (Trending), ADX Rising, MACD Fresh Crossover, Vol Above Avg 1.9x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: IT, Institutional Accumulation, Delivery 48%
+
+8. 360ONE -- Score: 71/100
+   Entry: 1279.90 | SL: 1228.90 | T1: 1356.40 | T2: 1407.40 | RR: 1:1.5
+   Tr:20 Mo:18 Vo:8 PA:8 RS:8 SM:9 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 38 (Strong Trend), RSI 70 (Power Zone), MACD Fresh Crossover, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 55% (Solid)
+
+9. NAUKRI -- Score: 70/100
+   Entry: 1298.80 | SL: 1240.29 | T1: 1386.56 | T2: 1445.07 | RR: 1:1.5
+   Tr:8 Mo:15 Vo:17 PA:13 RS:8 SM:9 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, ADX Rising, RSI 66 (Power Zone), MACD Bullish, Vol Surge 2.9x, Strong Delivery (Close near High), 20-Day Breakout, Bullish Engulfing, Marubozu, Strong RS vs Nifty, Consistent Buying, Delivery 52% (Solid)
+
+10. PETRONET -- Score: 70/100
+   Entry: 346.45 | SL: 335.10 | T1: 369.15 | T2: 380.51 | RR: 1:2.0
+   Tr:20 Mo:18 Vo:4 PA:13 RS:5 SM:10 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 38 (Strong Trend), ADX Rising, RSI 68 (Power Zone), MACD Fresh Crossover, 20-Day Breakout, Morning Star, Outperforming Nifty, Institutional Accumulation, Delivery 65% (Strong Accumulation)
+
+
+────────────────────────────────────────────────────────────
+
