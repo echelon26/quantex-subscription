@@ -1,31 +1,5 @@
 [
   {
-    "date": "Wed, 05 Aug 2026",
-    "fear_greed": 83.4,
-    "fear_greed_prev": null,
-    "fear_greed_label": "Extreme Greed",
-    "gift_nifty": 24774.3,
-    "nifty": 24774.3,
-    "sensex": 78639.03,
-    "bank_nifty": 58247.95,
-    "vix": 11.93,
-    "top_gainers": [
-      "ATHERENERG",
-      "KEI",
-      "AEGISLOG",
-      "BLUEDART",
-      "GRAPHITE"
-    ],
-    "top_losers": [
-      "LICI",
-      "JAINREC",
-      "UPL",
-      "PRESTIGE",
-      "OBEROIRLTY"
-    ],
-    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-08-05.pdf"
-  },
-  {
     "date": "Thu, 06 Aug 2026",
     "fear_greed": 78.1,
     "fear_greed_prev": null,
@@ -2338,5 +2312,31 @@
       "TRITURBINE"
     ],
     "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-08.pdf"
+  },
+  {
+    "date": "Wed, 09 Dec 2026",
+    "fear_greed": 85.9,
+    "fear_greed_prev": null,
+    "fear_greed_label": "Extreme Greed",
+    "gift_nifty": 25935.35,
+    "nifty": 25935.35,
+    "sensex": 84406.94,
+    "bank_nifty": 64155.65,
+    "vix": 14.43,
+    "top_gainers": [
+      "DATAPATTNS",
+      "HSCL",
+      "RRKABEL",
+      "KPITTECH",
+      "BHARATFORG"
+    ],
+    "top_losers": [
+      "ANTHEM",
+      "ADANIPOWER",
+      "TRITURBINE",
+      "WOCKPHARMA",
+      "GESHIP"
+    ],
+    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-09.pdf"
   }
 ]
