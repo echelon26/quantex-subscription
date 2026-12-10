@@ -1,0 +1,39 @@
+============================================================
+QUANTEX PRO SCANNER — 2026-12-10 at 09:48 AM IST
+Regime: BULLISH (risk-on) | VIX: 14.44 | Min Score: 60
+Qualified: 6 stocks | Top 10 below
+============================================================
+
+1. ZYDUSLIFE -- Score: 71/100
+   Entry: 1250.50 | SL: 1203.61 | T1: 1320.83 | T2: 1367.72 | RR: 1:1.5
+   Tr:14 Mo:18 Vo:12 PA:8 RS:9 SM:10 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX Rising, RSI 63 (Power Zone), MACD Fresh Crossover, Strong Delivery (Close near High), 20-Day Breakout, Outperforming Nifty, Sector Top 3: PHARMA, Institutional Accumulation, Delivery 52% (Solid)
+
+2. UBL -- Score: 70/100
+   Entry: 1302.90 | SL: 1254.00 | T1: 1376.25 | T2: 1425.15 | RR: 1:1.5
+   Tr:20 Mo:15 Vo:17 PA:8 RS:5 SM:5 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 34 (Strong Trend), RSI 67 (Power Zone), MACD Bullish, Vol Surge 2.1x, Strong Delivery (Close near High), 20-Day Breakout, Outperforming Nifty, Delivery 56% (Solid)
+
+3. BIOCON -- Score: 67/100
+   Entry: 402.95 | SL: 387.86 | T1: 425.58 | T2: 428.07 | RR: 1:1.5
+   Tr:14 Mo:10 Vo:13 PA:8 RS:12 SM:10 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, ADX 23 (Trending), ADX Rising, MACD Bullish, Vol Surge 2.5x, 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: PHARMA, Institutional Accumulation, Delivery 46%
+
+4. 360ONE -- Score: 63/100
+   Entry: 1265.60 | SL: 1214.64 | T1: 1342.03 | T2: 1342.30 | RR: 1:1.5
+   Tr:16 Mo:18 Vo:7 PA:4 RS:8 SM:10 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, ADX 38 (Strong Trend), ADX Rising, RSI 65 (Power Zone), MACD Fresh Crossover, Vol Above Avg 1.5x, Near Breakout, Strong RS vs Nifty, Institutional Accumulation, Delivery 54% (Solid)
+
+5. GAIL -- Score: 60/100
+   Entry: 201.29 | SL: 194.78 | T1: 214.32 | T2: 215.91 | RR: 1:2.0
+   Tr:20 Mo:10 Vo:8 PA:4 RS:8 SM:10 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 37 (Strong Trend), ADX Rising, MACD Bullish, Near Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 61% (Strong Accumulation)
+
+6. APOLLOTYRE -- Score: 60/100
+   Entry: 435.10 | SL: 418.61 | T1: 468.09 | T2: 484.58 | RR: 1:2.0
+   Tr:16 Mo:18 Vo:7 PA:4 RS:5 SM:10 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, ADX 35 (Strong Trend), ADX Rising, RSI 62 (Power Zone), MACD Fresh Crossover, Vol Above Avg 1.9x, Near Breakout, Outperforming Nifty, Institutional Accumulation, Delivery 51% (Solid)
+
+
+────────────────────────────────────────────────────────────
+
