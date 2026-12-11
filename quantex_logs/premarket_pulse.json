@@ -1,31 +1,5 @@
 [
   {
-    "date": "Fri, 07 Aug 2026",
-    "fear_greed": 77.8,
-    "fear_greed_prev": null,
-    "fear_greed_label": "Extreme Greed",
-    "gift_nifty": 24636.0,
-    "nifty": 24636.0,
-    "sensex": 78954.76,
-    "bank_nifty": 58063.65,
-    "vix": 12.16,
-    "top_gainers": [
-      "NEULANDLAB",
-      "GODIGIT",
-      "TATATECH",
-      "MAZDOCK",
-      "HAL"
-    ],
-    "top_losers": [
-      "FSL",
-      "IKS",
-      "BLUESTARCO",
-      "SAREGAMA",
-      "CEMPRO"
-    ],
-    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-08-07.pdf"
-  },
-  {
     "date": "Mon, 10 Aug 2026",
     "fear_greed": 75.5,
     "fear_greed_prev": null,
@@ -2338,5 +2312,31 @@
       "ADANIENSOL"
     ],
     "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-10.pdf"
+  },
+  {
+    "date": "Fri, 11 Dec 2026",
+    "fear_greed": 84.7,
+    "fear_greed_prev": null,
+    "fear_greed_label": "Extreme Greed",
+    "gift_nifty": 25963.35,
+    "nifty": 25963.35,
+    "sensex": 84512.45,
+    "bank_nifty": 64295.95,
+    "vix": 14.45,
+    "top_gainers": [
+      "SAMMAANCAP",
+      "OLAELEC",
+      "NAUKRI",
+      "PWL",
+      "TATAELXSI"
+    ],
+    "top_losers": [
+      "DIXON",
+      "PTCIL",
+      "PFOCUS",
+      "DATAPATTNS",
+      "ADANIENSOL"
+    ],
+    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-11.pdf"
   }
 ]
