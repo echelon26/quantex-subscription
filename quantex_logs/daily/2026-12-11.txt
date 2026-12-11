@@ -1,0 +1,54 @@
+============================================================
+QUANTEX PRO SCANNER — 2026-12-11 at 09:48 AM IST
+Regime: BULLISH (risk-on) | VIX: 14.90 | Min Score: 60
+Qualified: 9 stocks | Top 10 below
+============================================================
+
+1. APOLLOTYRE -- Score: 76/100
+   Entry: 456.30 | SL: 438.16 | T1: 492.57 | T2: 510.71 | RR: 1:2.0
+   Tr:16 Mo:13 Vo:17 PA:8 RS:12 SM:10 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, ADX 38 (Strong Trend), ADX Rising, MACD Fresh Crossover, Vol Surge 4.0x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: AUTO, Institutional Accumulation, Delivery 51% (Solid)
+
+2. INDIGO -- Score: 68/100
+   Entry: 5810.50 | SL: 5609.51 | T1: 6111.98 | T2: 6312.97 | RR: 1:1.5
+   Tr:18 Mo:11 Vo:12 PA:13 RS:5 SM:9 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 23 (Trending), ADX Rising, RSI 67 (Power Zone), Strong Delivery (Close near High), 20-Day Breakout, Marubozu, Outperforming Nifty, Consistent Buying, Delivery 51% (Solid)
+
+3. PIDILITIND -- Score: 68/100
+   Entry: 1636.80 | SL: 1577.02 | T1: 1726.47 | T2: 1786.25 | RR: 1:1.5
+   Tr:12 Mo:18 Vo:8 PA:8 RS:12 SM:10 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, ADX Rising, RSI 62 (Power Zone), MACD Fresh Crossover, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: CHEMICALS, Consistent Buying, Delivery 61% (Strong Accumulation)
+
+4. AXISBANK -- Score: 67/100
+   Entry: 1467.00 | SL: 1415.84 | T1: 1569.33 | T2: 1620.49 | RR: 1:2.0
+   Tr:20 Mo:11 Vo:8 PA:13 RS:10 SM:5 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 51 (Strong Trend), ADX Rising, RSI 67 (Power Zone), Strong Delivery (Close near High), 20-Day Breakout, Marubozu, Strong RS vs Nifty, Delivery 55% (Solid)
+
+5. ENDURANCE -- Score: 66/100
+   Entry: 2760.40 | SL: 2632.59 | T1: 3016.02 | T2: 3143.83 | RR: 1:2.0
+   Tr:14 Mo:18 Vo:4 PA:8 RS:12 SM:10 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, ADX 23 (Trending), ADX Rising, RSI 67 (Power Zone), MACD Fresh Crossover, 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: AUTO, Institutional Accumulation, Delivery 59% (Solid)
+
+6. ZYDUSLIFE -- Score: 63/100
+   Entry: 1257.60 | SL: 1211.92 | T1: 1348.96 | T2: 1394.64 | RR: 1:2.0
+   Tr:14 Mo:18 Vo:4 PA:13 RS:5 SM:9 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX Rising, RSI 64 (Power Zone), MACD Fresh Crossover, 20-Day Breakout, Bullish Engulfing, Outperforming Nifty, Consistent Buying, Delivery 51% (Solid)
+
+7. SONACOMS -- Score: 63/100
+   Entry: 982.05 | SL: 944.55 | T1: 1057.04 | T2: 1094.54 | RR: 1:2.0
+   Tr:18 Mo:15 Vo:4 PA:9 RS:12 SM:5 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 24 (Trending), ADX Rising, RSI 69 (Power Zone), MACD Bullish, Near Breakout, Bullish Engulfing, Strong RS vs Nifty, Sector Top 3: AUTO, Delivery 52% (Solid)
+
+8. MAHABANK -- Score: 63/100
+   Entry: 106.98 | SL: 101.70 | T1: 114.90 | T2: 122.82 | RR: 1:1.5
+   Tr:20 Mo:13 Vo:4 PA:9 RS:10 SM:7 MTF:0
+   Hold: 3-5 days | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 42 (Strong Trend), ADX Rising, MACD Fresh Crossover, Near Breakout, Bullish Engulfing, Strong RS vs Nifty, Consistent Buying, Delivery 42%
+
+9. CIPLA -- Score: 60/100
+   Entry: 1501.00 | SL: 1456.95 | T1: 1567.07 | T2: 1597.00 | RR: 1:1.5
+   Tr:20 Mo:15 Vo:4 PA:4 RS:8 SM:9 MTF:0
+   Hold: 3-5 days | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 39 (Strong Trend), ADX Rising, RSI 69 (Power Zone), MACD Bullish, Near Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 59% (Solid)
+
+
+────────────────────────────────────────────────────────────
+
