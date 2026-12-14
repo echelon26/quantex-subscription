@@ -1,31 +1,5 @@
 [
   {
-    "date": "Mon, 10 Aug 2026",
-    "fear_greed": 75.5,
-    "fear_greed_prev": null,
-    "fear_greed_label": "Extreme Greed",
-    "gift_nifty": 24570.65,
-    "nifty": 24570.65,
-    "sensex": 78499.17,
-    "bank_nifty": 57746.45,
-    "vix": 12.16,
-    "top_gainers": [
-      "SAPPHIRE",
-      "ENRIN",
-      "TATATECH",
-      "DEVYANI",
-      "MOTHERSON"
-    ],
-    "top_losers": [
-      "JYOTICNC",
-      "CROMPTON",
-      "EIHOTEL",
-      "BAJFINANCE",
-      "ECLERX"
-    ],
-    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-08-10.pdf"
-  },
-  {
     "date": "Tue, 11 Aug 2026",
     "fear_greed": 75.5,
     "fear_greed_prev": null,
@@ -2338,5 +2312,31 @@
       "ADANIENSOL"
     ],
     "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-11.pdf"
+  },
+  {
+    "date": "Mon, 14 Dec 2026",
+    "fear_greed": 81.8,
+    "fear_greed_prev": null,
+    "fear_greed_label": "Extreme Greed",
+    "gift_nifty": 25921.8,
+    "nifty": 25921.8,
+    "sensex": 84605.19,
+    "bank_nifty": 64552.9,
+    "vix": 14.85,
+    "top_gainers": [
+      "SWIGGY",
+      "CRAFTSMAN",
+      "CARBORUNIV",
+      "CROMPTON",
+      "PFOCUS"
+    ],
+    "top_losers": [
+      "PIIND",
+      "PATANJALI",
+      "STLTECH",
+      "BBOX",
+      "TRIDENT"
+    ],
+    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-14.pdf"
   }
 ]
