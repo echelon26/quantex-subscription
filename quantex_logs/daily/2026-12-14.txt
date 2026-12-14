@@ -1,0 +1,49 @@
+============================================================
+QUANTEX PRO SCANNER — 2026-12-14 at 09:48 AM IST
+Regime: BULLISH (risk-on) | VIX: 14.93 | Min Score: 60
+Qualified: 8 stocks | Top 10 below
+============================================================
+
+1. APOLLOTYRE -- Score: 74/100
+   Entry: 462.45 | SL: 444.08 | T1: 490.01 | T2: 508.38 | RR: 1:1.5
+   Tr:16 Mo:13 Vo:15 PA:8 RS:12 SM:10 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, ADX 41 (Strong Trend), ADX Rising, MACD Fresh Crossover, Vol Above Avg 1.6x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: AUTO, Institutional Accumulation, Delivery 51% (Solid)
+
+2. SUNPHARMA -- Score: 73/100
+   Entry: 1983.10 | SL: 1919.44 | T1: 2110.42 | T2: 2174.08 | RR: 1:2.0
+   Tr:16 Mo:18 Vo:13 PA:8 RS:8 SM:10 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, ADX 36 (Strong Trend), ADX Rising, RSI 65 (Power Zone), MACD Fresh Crossover, Vol Surge 2.3x, 20-Day Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 64% (Strong Accumulation)
+
+3. TATACOMM -- Score: 73/100
+   Entry: 1876.60 | SL: 1795.58 | T1: 2038.64 | T2: 2119.66 | RR: 1:2.0
+   Tr:18 Mo:18 Vo:17 PA:13 RS:2 SM:5 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, Supertrend FLIP Bullish, ADX 22 (Trending), ADX Rising, RSI 68 (Power Zone), MACD Fresh Crossover, Vol Surge 7.7x, Strong Delivery (Close near High), 20-Day Breakout, Morning Star, Delivery 58% (Solid)
+
+4. ANGELONE -- Score: 72/100
+   Entry: 404.90 | SL: 382.25 | T1: 438.88 | T2: 461.53 | RR: 1:1.5
+   Tr:16 Mo:13 Vo:15 PA:8 RS:12 SM:8 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, ADX 49 (Strong Trend), ADX Rising, MACD Fresh Crossover, Vol Above Avg 1.8x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: FINANCE, Institutional Accumulation, Delivery 37% (Weak — mostly intraday)
+
+5. ENDURANCE -- Score: 68/100
+   Entry: 2973.70 | SL: 2821.76 | T1: 3247.18 | T2: 3383.93 | RR: 1:1.8
+   Tr:20 Mo:9 Vo:9 PA:8 RS:12 SM:10 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 26 (Strong Trend), ADX Rising, MACD Fresh Crossover, Vol Surge 11.1x, 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: AUTO, Institutional Accumulation, Delivery 59% (Solid)
+
+6. HDFCAMC -- Score: 62/100
+   Entry: 2747.40 | SL: 2641.35 | T1: 2906.47 | T2: 2948.08 | RR: 1:1.5
+   Tr:16 Mo:11 Vo:12 PA:4 RS:9 SM:10 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, ADX 28 (Strong Trend), ADX Rising, RSI 65 (Power Zone), Strong Delivery (Close near High), Near Breakout, Outperforming Nifty, Sector Top 3: FINANCE, Institutional Accumulation, Delivery 52% (Solid)
+
+7. MOTILALOFS -- Score: 61/100
+   Entry: 1305.70 | SL: 1241.52 | T1: 1401.96 | T2: 1466.14 | RR: 1:1.5
+   Tr:16 Mo:13 Vo:4 PA:8 RS:12 SM:8 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, ADX 45 (Strong Trend), ADX Rising, MACD Fresh Crossover, 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: FINANCE, Institutional Accumulation, Delivery 39% (Weak — mostly intraday)
+
+8. M&M -- Score: 60/100
+   Entry: 3516.70 | SL: 3388.28 | T1: 3709.32 | T2: 3837.73 | RR: 1:1.5
+   Tr:20 Mo:11 Vo:4 PA:4 RS:12 SM:9 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 39 (Strong Trend), RSI 65 (Power Zone), Near Breakout, Strong RS vs Nifty, Sector Top 3: AUTO, Consistent Buying, Delivery 54% (Solid)
+
+
+────────────────────────────────────────────────────────────
+
