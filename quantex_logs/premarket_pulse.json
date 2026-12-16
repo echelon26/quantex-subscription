@@ -1,31 +1,5 @@
 [
   {
-    "date": "Wed, 12 Aug 2026",
-    "fear_greed": 70.6,
-    "fear_greed_prev": null,
-    "fear_greed_label": "Greed",
-    "gift_nifty": 24471.7,
-    "nifty": 24471.7,
-    "sensex": 78154.25,
-    "bank_nifty": 57446.25,
-    "vix": 12.25,
-    "top_gainers": [
-      "CHENNPETRO",
-      "FINCABLES",
-      "MRPL",
-      "POWERINDIA",
-      "GLAND"
-    ],
-    "top_losers": [
-      "TRITURBINE",
-      "BALRAMCHIN",
-      "AFCONS",
-      "ABFRL",
-      "ACE"
-    ],
-    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-08-12.pdf"
-  },
-  {
     "date": "Thu, 13 Aug 2026",
     "fear_greed": 70.7,
     "fear_greed_prev": null,
@@ -2338,5 +2312,31 @@
       "TRIDENT"
     ],
     "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-15.pdf"
+  },
+  {
+    "date": "Wed, 16 Dec 2026",
+    "fear_greed": 81.7,
+    "fear_greed_prev": null,
+    "fear_greed_label": "Extreme Greed",
+    "gift_nifty": 25931.5,
+    "nifty": 25931.5,
+    "sensex": 84602.55,
+    "bank_nifty": 64391.65,
+    "vix": 14.97,
+    "top_gainers": [
+      "AVANTIFEED",
+      "TATACOMM",
+      "CMPDI",
+      "PARADEEP",
+      "RKFORGE"
+    ],
+    "top_losers": [
+      "GAIL",
+      "PATANJALI",
+      "NUVOCO",
+      "EMMVEE",
+      "PETRONET"
+    ],
+    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-16.pdf"
   }
 ]
