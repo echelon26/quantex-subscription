@@ -1,0 +1,49 @@
+============================================================
+QUANTEX PRO SCANNER — 2026-12-16 at 09:48 AM IST
+Regime: BULLISH (risk-on) | VIX: 14.55 | Min Score: 60
+Qualified: 8 stocks | Top 10 below
+============================================================
+
+1. SUNPHARMA -- Score: 77/100
+   Entry: 2077.60 | SL: 2009.02 | T1: 2214.76 | T2: 2283.34 | RR: 1:2.0
+   Tr:20 Mo:13 Vo:15 PA:8 RS:12 SM:9 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 40 (Strong Trend), ADX Rising, MACD Fresh Crossover, Vol Above Avg 1.8x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: PHARMA, Consistent Buying, Delivery 59% (Solid)
+
+2. GLENMARK -- Score: 73/100
+   Entry: 3116.30 | SL: 2974.87 | T1: 3399.15 | T2: 3540.58 | RR: 1:2.0
+   Tr:20 Mo:10 Vo:13 PA:8 RS:12 SM:10 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 60 (Strong Trend), ADX Rising, MACD Bullish, Vol Surge 2.0x, 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: PHARMA, Institutional Accumulation, Delivery 49%
+
+3. LUPIN -- Score: 71/100
+   Entry: 2159.80 | SL: 2094.37 | T1: 2257.95 | T2: 2295.68 | RR: 1:1.5
+   Tr:16 Mo:15 Vo:12 PA:9 RS:12 SM:7 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, ADX 26 (Strong Trend), ADX Rising, RSI 64 (Power Zone), MACD Bullish, Strong Delivery (Close near High), Near Breakout, Bullish Engulfing, Marubozu, Strong RS vs Nifty, Sector Top 3: PHARMA, Delivery 61% (Strong Accumulation)
+
+4. LT -- Score: 66/100
+   Entry: 4288.80 | SL: 4177.82 | T1: 4455.27 | T2: 4591.42 | RR: 1:1.5
+   Tr:16 Mo:18 Vo:9 PA:8 RS:5 SM:10 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, ADX 38 (Strong Trend), ADX Rising, RSI 68 (Power Zone), MACD Fresh Crossover, Vol Surge 2.1x, 20-Day Breakout, Outperforming Nifty, Institutional Accumulation, Delivery 52% (Solid)
+
+5. DATAPATTNS -- Score: 64/100
+   Entry: 5050.00 | SL: 4731.23 | T1: 5528.16 | T2: 5846.93 | RR: 1:1.5
+   Tr:16 Mo:10 Vo:17 PA:13 RS:8 SM:0 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, ADX 30 (Strong Trend), ADX Rising, MACD Bullish, Vol Surge 3.6x, Strong Delivery (Close near High), 20-Day Breakout, Bullish Engulfing, Marubozu, Strong RS vs Nifty, ⚠️ Delivery 21% (Algo/Short-Cover)
+
+6. TORNTPHARM -- Score: 64/100
+   Entry: 5185.50 | SL: 5026.76 | T1: 5502.99 | T2: 5661.73 | RR: 1:2.0
+   Tr:16 Mo:18 Vo:0 PA:8 RS:12 SM:10 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, ADX 34 (Strong Trend), ADX Rising, RSI 67 (Power Zone), MACD Fresh Crossover, 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: PHARMA, Consistent Buying, Delivery 64% (Strong Accumulation)
+
+7. DEEPAKNTR -- Score: 64/100
+   Entry: 1632.40 | SL: 1570.56 | T1: 1725.15 | T2: 1796.74 | RR: 1:1.5
+   Tr:14 Mo:15 Vo:8 PA:9 RS:8 SM:10 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, ADX 24 (Trending), ADX Rising, RSI 61 (Power Zone), MACD Bullish, Strong Delivery (Close near High), Near Breakout, Morning Star, Strong RS vs Nifty, Institutional Accumulation, Delivery 48%
+
+8. SANOFI -- Score: 60/100
+   Entry: 3365.00 | SL: 3265.67 | T1: 3563.66 | T2: 3662.99 | RR: 1:2.0
+   Tr:20 Mo:18 Vo:4 PA:4 RS:9 SM:5 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 30 (Strong Trend), ADX Rising, RSI 61 (Power Zone), MACD Fresh Crossover, Near Breakout, Outperforming Nifty, Sector Top 3: PHARMA, Delivery 53% (Solid)
+
+
+────────────────────────────────────────────────────────────
+
