@@ -1,0 +1,59 @@
+============================================================
+QUANTEX PRO SCANNER — 2026-12-17 at 09:48 AM IST
+Regime: BULLISH (risk-on) | VIX: 14.20 | Min Score: 60
+Qualified: 13 stocks | Top 10 below
+============================================================
+
+1. LUPIN -- Score: 76/100
+   Entry: 2204.40 | SL: 2134.22 | T1: 2309.67 | T2: 2383.60 | RR: 1:1.5
+   Tr:16 Mo:15 Vo:15 PA:8 RS:12 SM:10 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, ADX 28 (Strong Trend), ADX Rising, RSI 68 (Power Zone), MACD Bullish, Vol Above Avg 1.8x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: PHARMA, Institutional Accumulation, Delivery 60% (Strong Accumulation)
+
+2. GLENMARK -- Score: 74/100
+   Entry: 3303.90 | SL: 3150.88 | T1: 3564.44 | T2: 3717.04 | RR: 1:1.7
+   Tr:16 Mo:6 Vo:17 PA:13 RS:12 SM:10 MTF:0
+   Hold: 3-5 days | Signals: EMA Stacked Bullish, ADX 61 (Strong Trend), ADX Rising, MACD Bullish, Vol Surge 2.4x, Strong Delivery (Close near High), 20-Day Breakout, Marubozu, Strong RS vs Nifty, Sector Top 3: PHARMA, Institutional Accumulation, Delivery 48%
+
+3. POONAWALLA -- Score: 72/100
+   Entry: 535.95 | SL: 511.82 | T1: 584.22 | T2: 618.93 | RR: 1:2.0
+   Tr:20 Mo:18 Vo:8 PA:8 RS:8 SM:10 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 34 (Strong Trend), ADX Rising, RSI 67 (Power Zone), MACD Fresh Crossover, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Institutional Accumulation, Delivery 53% (Solid)
+
+4. CHALET -- Score: 69/100
+   Entry: 910.00 | SL: 873.57 | T1: 982.85 | T2: 1019.28 | RR: 1:2.0
+   Tr:16 Mo:18 Vo:12 PA:4 RS:10 SM:9 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, ADX 27 (Strong Trend), ADX Rising, RSI 67 (Power Zone), MACD Fresh Crossover, Strong Delivery (Close near High), Near Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 55% (Solid)
+
+5. CESC -- Score: 67/100
+   Entry: 131.80 | SL: 126.49 | T1: 139.77 | T2: 143.38 | RR: 1:1.5
+   Tr:10 Mo:15 Vo:15 PA:8 RS:10 SM:9 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, ADX Rising, RSI 63 (Power Zone), MACD Bullish, Vol Above Avg 1.7x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 54% (Solid)
+
+6. INDUSINDBK -- Score: 62/100
+   Entry: 984.20 | SL: 942.22 | T1: 1047.16 | T2: 1058.03 | RR: 1:1.5
+   Tr:20 Mo:15 Vo:4 PA:5 RS:8 SM:10 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 36 (Strong Trend), RSI 60 (Power Zone), MACD Bullish, Morning Star, Strong RS vs Nifty, Institutional Accumulation, Delivery 45%
+
+7. ZYDUSLIFE -- Score: 62/100
+   Entry: 1331.00 | SL: 1277.45 | T1: 1411.33 | T2: 1464.88 | RR: 1:1.5
+   Tr:12 Mo:10 Vo:17 PA:8 RS:12 SM:3 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, ADX Rising, MACD Bullish, Vol Surge 3.8x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: PHARMA, Delivery 50%
+
+8. IPCALAB -- Score: 62/100
+   Entry: 1883.80 | SL: 1786.18 | T1: 2030.23 | T2: 2096.23 | RR: 1:1.5
+   Tr:11 Mo:15 Vo:8 PA:9 RS:9 SM:10 MTF:0
+   Hold: 2-3 weeks | Signals: ADX 46 (Strong Trend), RSI 57 (Power Zone), MACD Bullish, Strong Delivery (Close near High), Near Breakout, Marubozu, Outperforming Nifty, Sector Top 3: PHARMA, Institutional Accumulation, Delivery 60% (Strong Accumulation)
+
+9. SONACOMS -- Score: 61/100
+   Entry: 999.65 | SL: 959.63 | T1: 1079.70 | T2: 1119.72 | RR: 1:2.0
+   Tr:20 Mo:15 Vo:4 PA:9 RS:8 SM:5 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 29 (Strong Trend), ADX Rising, RSI 68 (Power Zone), MACD Bullish, Near Breakout, Bullish Engulfing, Strong RS vs Nifty, Delivery 51% (Solid)
+
+10. BIOCON -- Score: 61/100
+   Entry: 429.85 | SL: 413.85 | T1: 458.64 | T2: 473.04 | RR: 1:1.8
+   Tr:16 Mo:6 Vo:12 PA:8 RS:12 SM:7 MTF:0
+   Hold: 3-5 days | Signals: EMA Stacked Bullish, ADX 35 (Strong Trend), ADX Rising, MACD Bullish, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: PHARMA, Consistent Buying, Delivery 42%
+
+
+────────────────────────────────────────────────────────────
+
