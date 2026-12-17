@@ -1,31 +1,5 @@
 [
   {
-    "date": "Thu, 13 Aug 2026",
-    "fear_greed": 70.7,
-    "fear_greed_prev": null,
-    "fear_greed_label": "Greed",
-    "gift_nifty": 24435.95,
-    "nifty": 24435.95,
-    "sensex": 77966.35,
-    "bank_nifty": 57885.85,
-    "vix": 11.69,
-    "top_gainers": [
-      "NATIONALUM",
-      "APARINDS",
-      "DEVYANI",
-      "ZEEL",
-      "FINCABLES"
-    ],
-    "top_losers": [
-      "GODREJCP",
-      "PIIND",
-      "JUBLPHARMA",
-      "RHIM",
-      "TECHNOE"
-    ],
-    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-08-13.pdf"
-  },
-  {
     "date": "Fri, 14 Aug 2026",
     "fear_greed": 69.7,
     "fear_greed_prev": null,
@@ -2338,5 +2312,31 @@
       "PETRONET"
     ],
     "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-16.pdf"
+  },
+  {
+    "date": "Thu, 17 Dec 2026",
+    "fear_greed": 73.3,
+    "fear_greed_prev": null,
+    "fear_greed_label": "Greed",
+    "gift_nifty": 25666.7,
+    "nifty": 25666.7,
+    "sensex": 83537.32,
+    "bank_nifty": 63250.95,
+    "vix": 14.58,
+    "top_gainers": [
+      "DATAPATTNS",
+      "CMPDI",
+      "SHRIPISTON",
+      "KIRLOSENG",
+      "RKFORGE"
+    ],
+    "top_losers": [
+      "MAHABANK",
+      "SYNGENE",
+      "SCI",
+      "BANKINDIA",
+      "LAURUSLABS"
+    ],
+    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-17.pdf"
   }
 ]
