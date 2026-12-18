@@ -1,0 +1,59 @@
+============================================================
+QUANTEX PRO SCANNER — 2026-12-18 at 09:48 AM IST
+Regime: BULLISH (risk-on) | VIX: 13.35 | Min Score: 60
+Qualified: 21 stocks | Top 10 below
+============================================================
+
+1. ALKEM -- Score: 77/100
+   Entry: 5418.00 | SL: 5245.10 | T1: 5677.35 | T2: 5689.16 | RR: 1:1.5
+   Tr:16 Mo:15 Vo:17 PA:8 RS:12 SM:9 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 21 (Trending), ADX Rising, RSI 65 (Power Zone), MACD Bullish, Vol Surge 2.5x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: PHARMA, Consistent Buying, Delivery 55% (Solid)
+
+2. POLYMED -- Score: 72/100
+   Entry: 1840.10 | SL: 1745.43 | T1: 2029.44 | T2: 2124.11 | RR: 1:2.0
+   Tr:14 Mo:10 Vo:17 PA:13 RS:8 SM:10 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, ADX 22 (Trending), ADX Rising, MACD Bullish, Vol Surge 4.1x, Strong Delivery (Close near High), 20-Day Breakout, Marubozu, Strong RS vs Nifty, Institutional Accumulation, Delivery 41%
+
+3. BIOCON -- Score: 69/100
+   Entry: 435.00 | SL: 419.11 | T1: 456.46 | T2: 466.14 | RR: 1:1.4
+   Tr:16 Mo:6 Vo:17 PA:8 RS:12 SM:10 MTF:0
+   Hold: 3-5 days | Signals: EMA Stacked Bullish, ADX 38 (Strong Trend), ADX Rising, MACD Bullish, Vol Surge 2.4x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: PHARMA, Institutional Accumulation, Delivery 42%
+
+4. SUNPHARMA -- Score: 68/100
+   Entry: 2168.00 | SL: 2094.83 | T1: 2299.71 | T2: 2365.57 | RR: 1:1.8
+   Tr:16 Mo:6 Vo:17 PA:8 RS:12 SM:9 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, ADX 44 (Strong Trend), ADX Rising, MACD Bullish, Vol Surge 2.6x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: PHARMA, Consistent Buying, Delivery 57% (Solid)
+
+5. CIPLA -- Score: 68/100
+   Entry: 1585.30 | SL: 1535.55 | T1: 1674.84 | T2: 1719.62 | RR: 1:1.8
+   Tr:16 Mo:6 Vo:17 PA:8 RS:12 SM:9 MTF:0
+   Hold: 3-5 days | Signals: EMA Stacked Bullish, ADX 44 (Strong Trend), ADX Rising, MACD Bullish, Vol Surge 2.0x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: PHARMA, Consistent Buying, Delivery 55% (Solid)
+
+6. CHALET -- Score: 68/100
+   Entry: 920.20 | SL: 883.98 | T1: 992.64 | T2: 1028.87 | RR: 1:2.0
+   Tr:16 Mo:18 Vo:4 PA:13 RS:8 SM:9 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, ADX 29 (Strong Trend), ADX Rising, RSI 69 (Power Zone), MACD Fresh Crossover, 20-Day Breakout, Hammer, Strong RS vs Nifty, Consistent Buying, Delivery 53% (Solid)
+
+7. LUPIN -- Score: 67/100
+   Entry: 2265.60 | SL: 2192.24 | T1: 2375.64 | T2: 2449.00 | RR: 1:1.5
+   Tr:16 Mo:10 Vo:12 PA:8 RS:12 SM:9 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, ADX 31 (Strong Trend), ADX Rising, MACD Bullish, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: PHARMA, Consistent Buying, Delivery 57% (Solid)
+
+8. NATCOPHARM -- Score: 66/100
+   Entry: 880.00 | SL: 843.55 | T1: 952.90 | T2: 989.35 | RR: 1:2.0
+   Tr:16 Mo:10 Vo:13 PA:8 RS:12 SM:7 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, ADX 32 (Strong Trend), ADX Rising, MACD Bullish, Vol Surge 6.2x, 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: PHARMA, Consistent Buying, Delivery 49%
+
+9. MARICO -- Score: 65/100
+   Entry: 962.00 | SL: 934.12 | T1: 1017.77 | T2: 1045.65 | RR: 1:2.0
+   Tr:20 Mo:11 Vo:4 PA:8 RS:12 SM:10 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 42 (Strong Trend), ADX Rising, RSI 64 (Power Zone), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: FMCG, Institutional Accumulation, Delivery 62% (Strong Accumulation)
+
+10. DEEPAKNTR -- Score: 65/100
+   Entry: 1654.10 | SL: 1593.10 | T1: 1776.09 | T2: 1837.09 | RR: 1:2.0
+   Tr:14 Mo:15 Vo:8 PA:8 RS:10 SM:10 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, ADX 25 (Trending), ADX Rising, RSI 63 (Power Zone), MACD Bullish, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Institutional Accumulation, Delivery 51% (Solid)
+
+
+────────────────────────────────────────────────────────────
+
