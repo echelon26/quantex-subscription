@@ -1,0 +1,49 @@
+============================================================
+QUANTEX PRO SCANNER — 2026-12-21 at 09:48 AM IST
+Regime: BULLISH (risk-on) | VIX: 13.62 | Min Score: 60
+Qualified: 8 stocks | Top 10 below
+============================================================
+
+1. ASTRAMICRO -- Score: 76/100
+   Entry: 1828.90 | SL: 1733.42 | T1: 1972.13 | T2: 2067.61 | RR: 1:1.5
+   Tr:18 Mo:15 Vo:17 PA:4 RS:12 SM:10 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 23 (Trending), ADX Rising, RSI 63 (Power Zone), MACD Bullish, Vol Surge 2.5x, Strong Delivery (Close near High), Near Breakout, Strong RS vs Nifty, Sector Top 3: DEFENCE, Institutional Accumulation, Delivery 40%
+
+2. METROPOLIS -- Score: 73/100
+   Entry: 664.35 | SL: 634.57 | T1: 717.95 | T2: 744.76 | RR: 1:1.8
+   Tr:20 Mo:9 Vo:17 PA:8 RS:10 SM:9 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 41 (Strong Trend), ADX Rising, MACD Fresh Crossover, Vol Surge 3.3x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 58% (Solid)
+
+3. CHALET -- Score: 67/100
+   Entry: 918.80 | SL: 886.63 | T1: 967.05 | T2: 978.16 | RR: 1:1.5
+   Tr:20 Mo:18 Vo:8 PA:4 RS:8 SM:9 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 30 (Strong Trend), ADX Rising, RSI 69 (Power Zone), MACD Fresh Crossover, Strong Delivery (Close near High), Near Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 54% (Solid)
+
+4. AUROPHARMA -- Score: 65/100
+   Entry: 1947.80 | SL: 1883.40 | T1: 2044.40 | T2: 2134.80 | RR: 1:1.5
+   Tr:16 Mo:18 Vo:7 PA:4 RS:10 SM:10 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, ADX 39 (Strong Trend), RSI 65 (Power Zone), MACD Fresh Crossover, Vol Above Avg 1.6x, Near Breakout, Strong RS vs Nifty, Institutional Accumulation, Delivery 54% (Solid)
+
+5. CROMPTON -- Score: 63/100
+   Entry: 225.33 | SL: 212.34 | T1: 244.82 | T2: 257.81 | RR: 1:1.5
+   Tr:14 Mo:15 Vo:13 PA:4 RS:9 SM:8 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX Rising, RSI 63 (Power Zone), MACD Bullish, Vol Surge 2.6x, Near Breakout, Outperforming Nifty, Sector Top 3: ELECTRICALS, Institutional Accumulation, Delivery 39% (Weak — mostly intraday)
+
+6. PARAS -- Score: 62/100
+   Entry: 1608.40 | SL: 1495.81 | T1: 1777.28 | T2: 1889.87 | RR: 1:1.5
+   Tr:16 Mo:15 Vo:15 PA:4 RS:12 SM:0 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, ADX 34 (Strong Trend), ADX Rising, RSI 68 (Power Zone), MACD Bullish, Vol Above Avg 1.9x, Strong Delivery (Close near High), Near Breakout, Strong RS vs Nifty, Sector Top 3: DEFENCE, ⚠️ Delivery 22% (Algo/Short-Cover)
+
+7. SASKEN -- Score: 62/100
+   Entry: 2327.30 | SL: 2177.82 | T1: 2529.10 | T2: 2663.63 | RR: 1:1.4
+   Tr:20 Mo:6 Vo:13 PA:8 RS:8 SM:7 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 44 (Strong Trend), ADX Rising, MACD Bullish, Vol Surge 2.4x, 20-Day Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 43%
+
+8. GLENMARK -- Score: 62/100
+   Entry: 3296.40 | SL: 3146.93 | T1: 3565.45 | T2: 3699.98 | RR: 1:1.8
+   Tr:16 Mo:6 Vo:11 PA:9 RS:10 SM:10 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, ADX 64 (Strong Trend), ADX Rising, MACD Bullish, Vol Above Avg 1.8x, Near Breakout, Bullish Engulfing, Strong RS vs Nifty, Institutional Accumulation, Delivery 46%
+
+
+────────────────────────────────────────────────────────────
+
