@@ -1,31 +1,5 @@
 [
   {
-    "date": "Tue, 18 Aug 2026",
-    "fear_greed": 67.0,
-    "fear_greed_prev": null,
-    "fear_greed_label": "Greed",
-    "gift_nifty": 24366.0,
-    "nifty": 24366.0,
-    "sensex": 78009.25,
-    "bank_nifty": 57491.1,
-    "vix": 11.31,
-    "top_gainers": [
-      "IPCALAB",
-      "HINDCOPPER",
-      "GPIL",
-      "INOXWIND",
-      "FINCABLES"
-    ],
-    "top_losers": [
-      "SCHNEIDER",
-      "BELRISE",
-      "NSLNISP",
-      "SAMMAANCAP",
-      "CPPLUS"
-    ],
-    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-08-18.pdf"
-  },
-  {
     "date": "Wed, 19 Aug 2026",
     "fear_greed": 56.4,
     "fear_greed_prev": null,
@@ -2338,5 +2312,31 @@
       "USHAMART"
     ],
     "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-21.pdf"
+  },
+  {
+    "date": "Tue, 22 Dec 2026",
+    "fear_greed": 69.3,
+    "fear_greed_prev": null,
+    "fear_greed_label": "Greed",
+    "gift_nifty": 25562.55,
+    "nifty": 25562.55,
+    "sensex": 83277.82,
+    "bank_nifty": 62906.95,
+    "vix": 13.62,
+    "top_gainers": [
+      "BELRISE",
+      "AFFLE",
+      "URBANCO",
+      "PIRAMALFIN",
+      "ENGINERSIN"
+    ],
+    "top_losers": [
+      "IIFL",
+      "VOGL",
+      "CUB",
+      "LGEINDIA",
+      "MAHABANK"
+    ],
+    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-22.pdf"
   }
 ]
