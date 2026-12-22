@@ -1,0 +1,34 @@
+============================================================
+QUANTEX PRO SCANNER — 2026-12-22 at 09:48 AM IST
+Regime: BULLISH (risk-on) | VIX: 13.41 | Min Score: 60
+Qualified: 5 stocks | Top 10 below
+============================================================
+
+1. FSL -- Score: 71/100
+   Entry: 305.00 | SL: 290.92 | T1: 333.17 | T2: 347.25 | RR: 1:2.0
+   Tr:18 Mo:15 Vo:15 PA:8 RS:8 SM:7 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 20 (Trending), ADX Rising, RSI 61 (Power Zone), MACD Bullish, Vol Above Avg 1.7x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 42%
+
+2. LAURUSLABS -- Score: 69/100
+   Entry: 2856.20 | SL: 2722.57 | T1: 3056.65 | T2: 3190.28 | RR: 1:1.5
+   Tr:20 Mo:11 Vo:17 PA:8 RS:10 SM:3 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 27 (Strong Trend), RSI 66 (Power Zone), Vol Surge 2.4x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Delivery 48%
+
+3. STARHEALTH -- Score: 65/100
+   Entry: 636.60 | SL: 607.36 | T1: 680.46 | T2: 688.73 | RR: 1:1.5
+   Tr:20 Mo:10 Vo:13 PA:4 RS:8 SM:10 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 30 (Strong Trend), ADX Rising, MACD Bullish, Vol Surge 2.5x, Near Breakout, Strong RS vs Nifty, Institutional Accumulation, Delivery 54% (Solid)
+
+4. LTTS -- Score: 63/100
+   Entry: 4711.90 | SL: 4519.13 | T1: 5097.44 | T2: 5290.22 | RR: 1:2.0
+   Tr:16 Mo:11 Vo:17 PA:8 RS:8 SM:3 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, ADX 39 (Strong Trend), RSI 69 (Power Zone), Vol Surge 2.5x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Delivery 43%
+
+5. AUROPHARMA -- Score: 61/100
+   Entry: 1954.80 | SL: 1889.23 | T1: 2053.16 | T2: 2134.80 | RR: 1:1.5
+   Tr:20 Mo:18 Vo:0 PA:4 RS:10 SM:9 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 40 (Strong Trend), ADX Rising, RSI 66 (Power Zone), MACD Fresh Crossover, Near Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 52% (Solid)
+
+
+────────────────────────────────────────────────────────────
+
