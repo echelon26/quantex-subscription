@@ -1,31 +1,5 @@
 [
   {
-    "date": "Wed, 19 Aug 2026",
-    "fear_greed": 56.4,
-    "fear_greed_prev": null,
-    "fear_greed_label": "Neutral",
-    "gift_nifty": 24154.9,
-    "nifty": 24154.9,
-    "sensex": 77235.46,
-    "bank_nifty": 57262.4,
-    "vix": 11.39,
-    "top_gainers": [
-      "JYOTICNC",
-      "TIINDIA",
-      "PFOCUS",
-      "GPIL",
-      "GLAXO"
-    ],
-    "top_losers": [
-      "J&KBANK",
-      "SBICARD",
-      "INOXWIND",
-      "PTCIL",
-      "OBEROIRLTY"
-    ],
-    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-08-19.pdf"
-  },
-  {
     "date": "Thu, 20 Aug 2026",
     "fear_greed": 55.7,
     "fear_greed_prev": null,
@@ -2338,5 +2312,31 @@
       "MAHABANK"
     ],
     "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-22.pdf"
+  },
+  {
+    "date": "Wed, 23 Dec 2026",
+    "fear_greed": 68.4,
+    "fear_greed_prev": null,
+    "fear_greed_label": "Greed",
+    "gift_nifty": 25562.55,
+    "nifty": 25562.55,
+    "sensex": 83277.82,
+    "bank_nifty": 62906.95,
+    "vix": 13.62,
+    "top_gainers": [
+      "BELRISE",
+      "AFFLE",
+      "ENGINERSIN",
+      "ZYDUSWELL",
+      "TEJASNET"
+    ],
+    "top_losers": [
+      "IIFL",
+      "VOGL",
+      "CUB",
+      "CGCL",
+      "LGEINDIA"
+    ],
+    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-23.pdf"
   }
 ]
