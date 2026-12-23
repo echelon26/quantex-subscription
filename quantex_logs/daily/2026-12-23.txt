@@ -1,0 +1,59 @@
+============================================================
+QUANTEX PRO SCANNER — 2026-12-23 at 09:48 AM IST
+Regime: BULLISH (risk-on) | VIX: 13.11 | Min Score: 60
+Qualified: 11 stocks | Top 10 below
+============================================================
+
+1. LUMAXTECH -- Score: 74/100
+   Entry: 2584.50 | SL: 2432.13 | T1: 2889.24 | T2: 2994.83 | RR: 1:2.0
+   Tr:16 Mo:18 Vo:17 PA:8 RS:8 SM:7 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, ADX 35 (Strong Trend), RSI 66 (Power Zone), MACD Fresh Crossover, Vol Surge 2.1x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 43%
+
+2. CYIENTDLM -- Score: 73/100
+   Entry: 958.00 | SL: 891.25 | T1: 1058.13 | T2: 1124.88 | RR: 1:1.5
+   Tr:16 Mo:18 Vo:13 PA:8 RS:8 SM:10 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX Rising, RSI 69 (Power Zone), MACD Fresh Crossover, Vol Surge 8.7x, 20-Day Breakout, Strong RS vs Nifty, Institutional Accumulation, Delivery 45%
+
+3. FORTIS -- Score: 68/100
+   Entry: 906.60 | SL: 883.45 | T1: 941.32 | T2: 978.19 | RR: 1:1.5
+   Tr:20 Mo:18 Vo:4 PA:9 RS:12 SM:5 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 35 (Strong Trend), ADX Rising, RSI 63 (Power Zone), MACD Fresh Crossover, Near Breakout, Bullish Engulfing, Strong RS vs Nifty, Sector Top 3: PHARMA, Delivery 51% (Solid)
+
+4. CHALET -- Score: 68/100
+   Entry: 936.65 | SL: 899.92 | T1: 991.74 | T2: 1028.47 | RR: 1:1.5
+   Tr:20 Mo:10 Vo:13 PA:8 RS:8 SM:9 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 35 (Strong Trend), ADX Rising, MACD Bullish, Vol Surge 2.2x, 20-Day Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 54% (Solid)
+
+5. BOSCHLTD -- Score: 65/100
+   Entry: 3245.00 | SL: 3083.53 | T1: 3462.99 | T2: 3544.20 | RR: 1:1.4
+   Tr:20 Mo:9 Vo:17 PA:8 RS:8 SM:3 MTF:0
+   Hold: 3-5 days | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 44 (Strong Trend), MACD Fresh Crossover, Vol Surge 3.9x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Delivery 46%
+
+6. LTTS -- Score: 62/100
+   Entry: 4696.70 | SL: 4507.02 | T1: 5076.06 | T2: 5265.74 | RR: 1:2.0
+   Tr:20 Mo:18 Vo:7 PA:4 RS:10 SM:3 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 41 (Strong Trend), ADX Rising, RSI 68 (Power Zone), MACD Fresh Crossover, Vol Above Avg 1.8x, Near Breakout, Strong RS vs Nifty, Delivery 41%
+
+7. ECLERX -- Score: 62/100
+   Entry: 1648.30 | SL: 1566.97 | T1: 1770.29 | T2: 1851.62 | RR: 1:1.5
+   Tr:10 Mo:15 Vo:9 PA:8 RS:10 SM:10 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, RSI 60 (Power Zone), MACD Bullish, Vol Surge 2.2x, 20-Day Breakout, Strong RS vs Nifty, Institutional Accumulation, Delivery 46%
+
+8. SANOFI -- Score: 61/100
+   Entry: 3352.00 | SL: 3246.02 | T1: 3510.97 | T2: 3684.05 | RR: 1:1.5
+   Tr:20 Mo:11 Vo:8 PA:5 RS:12 SM:5 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 26 (Strong Trend), RSI 59 (Power Zone), Strong Delivery (Close near High), Bullish Engulfing, Strong RS vs Nifty, Sector Top 3: PHARMA, Delivery 51% (Solid)
+
+9. POLYMED -- Score: 61/100
+   Entry: 2001.90 | SL: 1894.77 | T1: 2146.53 | T2: 2163.01 | RR: 1:1.4
+   Tr:16 Mo:6 Vo:15 PA:8 RS:8 SM:8 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, ADX 29 (Strong Trend), ADX Rising, MACD Bullish, Vol Above Avg 1.9x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Institutional Accumulation, Delivery 36% (Weak — mostly intraday)
+
+10. ASTRAMICRO -- Score: 60/100
+   Entry: 1802.00 | SL: 1726.13 | T1: 1915.80 | T2: 1939.97 | RR: 1:1.5
+   Tr:18 Mo:15 Vo:4 PA:4 RS:12 SM:7 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 22 (Trending), RSI 58 (Power Zone), MACD Bullish, Near Breakout, Strong RS vs Nifty, Sector Top 3: DEFENCE, Consistent Buying, Delivery 41%
+
+
+────────────────────────────────────────────────────────────
+
