@@ -1,0 +1,29 @@
+============================================================
+QUANTEX PRO SCANNER — 2026-12-24 at 09:48 AM IST
+Regime: BULLISH (risk-on) | VIX: 12.76 | Min Score: 60
+Qualified: 4 stocks | Top 10 below
+============================================================
+
+1. ASTRAMICRO -- Score: 73/100
+   Entry: 1895.60 | SL: 1792.31 | T1: 2050.54 | T2: 2153.83 | RR: 1:1.5
+   Tr:14 Mo:15 Vo:17 PA:8 RS:12 SM:7 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, ADX 22 (Trending), RSI 66 (Power Zone), MACD Bullish, Vol Surge 2.7x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: DEFENCE, Consistent Buying, Delivery 41%
+
+2. VINATIORGA -- Score: 68/100
+   Entry: 1173.10 | SL: 1118.45 | T1: 1255.08 | T2: 1309.73 | RR: 1:1.5
+   Tr:9 Mo:11 Vo:17 PA:13 RS:8 SM:10 MTF:0
+   Hold: 2-3 weeks | Signals: ADX 20 (Trending), RSI 59 (Power Zone), Vol Surge 4.8x, Strong Delivery (Close near High), 20-Day Breakout, Marubozu, Strong RS vs Nifty, Consistent Buying, Delivery 61% (Strong Accumulation)
+
+3. LAURUSLABS -- Score: 65/100
+   Entry: 2918.40 | SL: 2789.59 | T1: 3111.61 | T2: 3194.16 | RR: 1:1.5
+   Tr:20 Mo:18 Vo:4 PA:8 RS:8 SM:7 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 28 (Strong Trend), ADX Rising, RSI 69 (Power Zone), MACD Fresh Crossover, 20-Day Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 46%
+
+4. FINEORG -- Score: 65/100
+   Entry: 7156.00 | SL: 6782.40 | T1: 7660.36 | T2: 8164.72 | RR: 1:1.3
+   Tr:20 Mo:9 Vo:13 PA:8 RS:8 SM:7 MTF:0
+   Hold: 3-5 days | Signals: EMA Stacked Bullish, Supertrend FLIP Bullish, ADX 48 (Strong Trend), MACD Fresh Crossover, Vol Surge 5.7x, 20-Day Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 50%
+
+
+────────────────────────────────────────────────────────────
+
