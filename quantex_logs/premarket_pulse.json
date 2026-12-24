@@ -1,31 +1,5 @@
 [
   {
-    "date": "Thu, 20 Aug 2026",
-    "fear_greed": 55.7,
-    "fear_greed_prev": null,
-    "fear_greed_label": "Neutral",
-    "gift_nifty": 24078.3,
-    "nifty": 24078.3,
-    "sensex": 76909.68,
-    "bank_nifty": 57239.75,
-    "vix": 11.32,
-    "top_gainers": [
-      "TIINDIA",
-      "PFOCUS",
-      "ACE",
-      "ZENTEC",
-      "GLAXO"
-    ],
-    "top_losers": [
-      "NETWEB",
-      "ACUTAAS",
-      "CEMPRO",
-      "HEG",
-      "POWERINDIA"
-    ],
-    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-08-20.pdf"
-  },
-  {
     "date": "Fri, 21 Aug 2026",
     "fear_greed": 63.7,
     "fear_greed_prev": null,
@@ -2338,5 +2312,31 @@
       "LGEINDIA"
     ],
     "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-23.pdf"
+  },
+  {
+    "date": "Thu, 24 Dec 2026",
+    "fear_greed": 65.4,
+    "fear_greed_prev": null,
+    "fear_greed_label": "Greed",
+    "gift_nifty": 25465.2,
+    "nifty": 25465.2,
+    "sensex": 82831.56,
+    "bank_nifty": 62739.0,
+    "vix": 13.38,
+    "top_gainers": [
+      "SJVN",
+      "SCI",
+      "LAURUSLABS",
+      "REDINGTON",
+      "LTTS"
+    ],
+    "top_losers": [
+      "CGCL",
+      "CUPID",
+      "ANURAS",
+      "BLS",
+      "WELSPUNLIV"
+    ],
+    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-24.pdf"
   }
 ]
