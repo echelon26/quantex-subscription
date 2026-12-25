@@ -1,19 +1,5 @@
 [
   {
-    "scan_date": "2026-08-20",
-    "scan_time": "2026-08-20T13:37:42.661001",
-    "stocks_scanned": 500,
-    "results_found": 1,
-    "results": [
-      {
-        "Date": "2026-08-20",
-        "Symbol": "AAVAS",
-        "Signals": "EPS In-Line | Flat -0.6% | High Vol 1.5x",
-        "CMP": 1364.9
-      }
-    ]
-  },
-  {
     "scan_date": "2026-08-21",
     "scan_time": "2026-08-21T13:38:50.996772",
     "stocks_scanned": 500,
@@ -5633,6 +5619,13 @@
   {
     "scan_date": "2026-12-24",
     "scan_time": "2026-12-24T13:34:49.919284",
+    "stocks_scanned": 500,
+    "results_found": 0,
+    "results": []
+  },
+  {
+    "scan_date": "2026-12-25",
+    "scan_time": "2026-12-25T13:35:11.982172",
     "stocks_scanned": 500,
     "results_found": 0,
     "results": []
