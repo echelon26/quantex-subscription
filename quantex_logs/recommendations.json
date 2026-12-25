@@ -77895,5 +77895,147 @@
         "est_days_to_t1": 3.0
       }
     ]
+  },
+  {
+    "scan_date": "2026-12-25",
+    "scan_time": "2026-12-25T09:49:04.802977",
+    "market_regime": {
+      "regime": "bullish",
+      "min_score": 60,
+      "label": "BULLISH (risk-on)",
+      "nifty_above_50dma": true,
+      "vix": 12.65999984741211
+    },
+    "min_score_threshold": 60,
+    "total_qualified": 3,
+    "sector_rankings": {
+      "SILVER_ETF": 1,
+      "GOLD_ETF": 2,
+      "DEFENCE": 3,
+      "CONSUMER": 4,
+      "POWER": 5,
+      "ENERGY": 6,
+      "RAILWAY": 7,
+      "INDEX_ETF": 8,
+      "BANKING": 9,
+      "AUTO": 10,
+      "METALS": 11,
+      "FINANCE": 12,
+      "IT": 13,
+      "FMCG": 14,
+      "INFRA": 15,
+      "PHARMA": 16,
+      "REALTY": 17,
+      "ELECTRICALS": 18,
+      "CHEMICALS": 19
+    },
+    "top_10": [
+      {
+        "symbol": "ASTRAMICRO",
+        "score": 71,
+        "breakdown": {
+          "Trend": 14,
+          "Momentum": 15,
+          "Volume": 17,
+          "Price Action": 8,
+          "Relative Strength": 12,
+          "Smart Money": 5,
+          "Multi-Timeframe": 0
+        },
+        "signals": [
+          "EMA Stacked Bullish",
+          "ADX 22 (Trending)",
+          "RSI 66 (Power Zone)",
+          "MACD Bullish",
+          "Vol Surge 2.8x",
+          "Strong Delivery (Close near High)",
+          "20-Day Breakout",
+          "Strong RS vs Nifty",
+          "Sector Top 3: DEFENCE",
+          "Consistent Buying",
+          "Delivery 37% (Weak \u2014 mostly intraday)"
+        ],
+        "entry": 1892.5,
+        "sl": 1789.21,
+        "target1": 2099.09,
+        "target2": 2202.38,
+        "hold_period": "1-2 weeks",
+        "cmp": 1892.5,
+        "delivery_today": 36.56,
+        "delivery_avg10": 41.001,
+        "target_method": "R:R 1:2",
+        "est_days_to_t1": 11.5
+      },
+      {
+        "symbol": "FINEORG",
+        "score": 65,
+        "breakdown": {
+          "Trend": 20,
+          "Momentum": 9,
+          "Volume": 17,
+          "Price Action": 8,
+          "Relative Strength": 8,
+          "Smart Money": 3,
+          "Multi-Timeframe": 0
+        },
+        "signals": [
+          "EMA Stacked Bullish",
+          "Supertrend FLIP Bullish",
+          "ADX 48 (Strong Trend)",
+          "MACD Fresh Crossover",
+          "Vol Surge 5.9x",
+          "Strong Delivery (Close near High)",
+          "20-Day Breakout",
+          "Strong RS vs Nifty",
+          "Consistent Buying",
+          "\u26a0\ufe0f Delivery 20% (Algo/Short-Cover)"
+        ],
+        "entry": 7271.5,
+        "sl": 6897.9,
+        "target1": 7943.98,
+        "target2": 8280.22,
+        "hold_period": "3-5 days",
+        "cmp": 7271.5,
+        "delivery_today": 20.23,
+        "delivery_avg10": 43.406,
+        "target_method": "R:R 1:2",
+        "est_days_to_t1": 4.0
+      },
+      {
+        "symbol": "LAURUSLABS",
+        "score": 63,
+        "breakdown": {
+          "Trend": 20,
+          "Momentum": 18,
+          "Volume": 4,
+          "Price Action": 8,
+          "Relative Strength": 8,
+          "Smart Money": 5,
+          "Multi-Timeframe": 0
+        },
+        "signals": [
+          "EMA Stacked Bullish",
+          "Supertrend Bullish",
+          "ADX 28 (Strong Trend)",
+          "ADX Rising",
+          "RSI 69 (Power Zone)",
+          "MACD Fresh Crossover",
+          "20-Day Breakout",
+          "Strong RS vs Nifty",
+          "Consistent Buying",
+          "Delivery 37% (Weak \u2014 mostly intraday)"
+        ],
+        "entry": 2916.0,
+        "sl": 2787.19,
+        "target1": 3173.61,
+        "target2": 3302.42,
+        "hold_period": "3-4 weeks",
+        "cmp": 2916.0,
+        "delivery_today": 36.95,
+        "delivery_avg10": 43.452,
+        "target_method": "R:R 1:2",
+        "est_days_to_t1": 18.2
+      }
+    ]
   }
 ]

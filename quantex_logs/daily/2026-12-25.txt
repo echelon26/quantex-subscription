@@ -1,0 +1,24 @@
+============================================================
+QUANTEX PRO SCANNER — 2026-12-25 at 09:49 AM IST
+Regime: BULLISH (risk-on) | VIX: 12.66 | Min Score: 60
+Qualified: 3 stocks | Top 10 below
+============================================================
+
+1. ASTRAMICRO -- Score: 71/100
+   Entry: 1892.50 | SL: 1789.21 | T1: 2099.09 | T2: 2202.38 | RR: 1:2.0
+   Tr:14 Mo:15 Vo:17 PA:8 RS:12 SM:5 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, ADX 22 (Trending), RSI 66 (Power Zone), MACD Bullish, Vol Surge 2.8x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Sector Top 3: DEFENCE, Consistent Buying, Delivery 37% (Weak — mostly intraday)
+
+2. FINEORG -- Score: 65/100
+   Entry: 7271.50 | SL: 6897.90 | T1: 7943.98 | T2: 8280.22 | RR: 1:1.8
+   Tr:20 Mo:9 Vo:17 PA:8 RS:8 SM:3 MTF:0
+   Hold: 3-5 days | Signals: EMA Stacked Bullish, Supertrend FLIP Bullish, ADX 48 (Strong Trend), MACD Fresh Crossover, Vol Surge 5.9x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Consistent Buying, ⚠️ Delivery 20% (Algo/Short-Cover)
+
+3. LAURUSLABS -- Score: 63/100
+   Entry: 2916.00 | SL: 2787.19 | T1: 3173.61 | T2: 3302.42 | RR: 1:2.0
+   Tr:20 Mo:18 Vo:4 PA:8 RS:8 SM:5 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 28 (Strong Trend), ADX Rising, RSI 69 (Power Zone), MACD Fresh Crossover, 20-Day Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 37% (Weak — mostly intraday)
+
+
+────────────────────────────────────────────────────────────
+
