@@ -1,31 +1,5 @@
 [
   {
-    "date": "Fri, 21 Aug 2026",
-    "fear_greed": 63.7,
-    "fear_greed_prev": null,
-    "fear_greed_label": "Greed",
-    "gift_nifty": 24231.85,
-    "nifty": 24231.85,
-    "sensex": 77537.72,
-    "bank_nifty": 57495.9,
-    "vix": 10.76,
-    "top_gainers": [
-      "BALRAMCHIN",
-      "NETWEB",
-      "MMTC",
-      "BRIGADE",
-      "COHANCE"
-    ],
-    "top_losers": [
-      "HSCL",
-      "ACUTAAS",
-      "ASTERDM",
-      "3MINDIA",
-      "ADANIENSOL"
-    ],
-    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-08-21.pdf"
-  },
-  {
     "date": "Mon, 24 Aug 2026",
     "fear_greed": 60.4,
     "fear_greed_prev": null,
@@ -2338,5 +2312,31 @@
       "WELSPUNLIV"
     ],
     "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-24.pdf"
+  },
+  {
+    "date": "Fri, 25 Dec 2026",
+    "fear_greed": 68.0,
+    "fear_greed_prev": null,
+    "fear_greed_label": "Greed",
+    "gift_nifty": 25526.0,
+    "nifty": 25526.0,
+    "sensex": 82965.33,
+    "bank_nifty": 62990.5,
+    "vix": 13.07,
+    "top_gainers": [
+      "JBMA",
+      "BOSCHLTD",
+      "OLECTRA",
+      "CGCL",
+      "MANAPPURAM"
+    ],
+    "top_losers": [
+      "SCI",
+      "CONCORDBIO",
+      "CLEANMAX",
+      "BLUESTARCO",
+      "DOMS"
+    ],
+    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-25.pdf"
   }
 ]
