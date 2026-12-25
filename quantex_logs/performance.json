@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-12-24T11:02:04.581118",
+  "last_updated": "2026-12-25T11:01:48.494216",
   "stats": {
-    "total_tracked": 193,
-    "total_closed": 123,
-    "active": 70,
-    "wins": 37,
-    "losses": 84,
+    "total_tracked": 189,
+    "total_closed": 126,
+    "active": 63,
+    "wins": 32,
+    "losses": 92,
     "expired": 2,
-    "win_rate": 30.1,
-    "avg_return": -0.45,
-    "total_return": -55.6,
-    "avg_win": 8.18,
-    "avg_loss": -4.26,
+    "win_rate": 25.4,
+    "avg_return": -1.27,
+    "total_return": -160.49,
+    "avg_win": 7.18,
+    "avg_loss": -4.28,
     "avg_days_held": 7.0,
-    "avg_win_days": 10.8,
-    "profit_factor": 0.85,
-    "t1_hits": 19,
-    "t2_hits": 18,
-    "high_score_win_rate": 18.8,
+    "avg_win_days": 11.8,
+    "profit_factor": 0.58,
+    "t1_hits": 18,
+    "t2_hits": 14,
+    "high_score_win_rate": 17.6,
     "best_trade": {
       "symbol": "IDEAFORGE",
       "return_pct": 16.73,
@@ -30,198 +30,6 @@
     }
   },
   "trades": [
-    {
-      "key": "OBEROIRLTY_2026-11-24",
-      "symbol": "OBEROIRLTY",
-      "scan_date": "2026-11-24",
-      "score": 73,
-      "entry": 1860.0,
-      "sl": 1785.69,
-      "target1": 1971.47,
-      "target2": 1995.99,
-      "regime": "BULLISH (risk-on)",
-      "hold_period_est": "5-8 days",
-      "target_method": "Weekly R1 + Weekly R2 + 52W High + Fib 1.618",
-      "outcome": "T2_HIT",
-      "exit_price": 1995.99,
-      "exit_date": "2026-12-01",
-      "days_held": 5,
-      "return_pct": 7.31,
-      "max_gain_pct": 7.65,
-      "max_drawdown_pct": -0.84,
-      "period_to_t1_days": 4,
-      "period_to_t2_days": 5,
-      "period_to_sl_days": null,
-      "period_total_days": 5,
-      "t1_hit_date": "2026-11-30",
-      "t1_hit_day": 4,
-      "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
-    },
-    {
-      "key": "CHALET_2026-11-24",
-      "symbol": "CHALET",
-      "scan_date": "2026-11-24",
-      "score": 69,
-      "entry": 869.25,
-      "sl": 831.19,
-      "target1": 926.33,
-      "target2": 997.75,
-      "regime": "BULLISH (risk-on)",
-      "hold_period_est": "2-3 weeks",
-      "target_method": "Fib 1.272 + Vol Profile + Resistance (2x) + Fib 1.618",
-      "outcome": "T1_HIT",
-      "exit_price": 920.3,
-      "exit_date": "2026-12-22",
-      "days_held": 20,
-      "return_pct": 5.87,
-      "max_gain_pct": 6.57,
-      "max_drawdown_pct": -2.29,
-      "period_to_t1_days": 20,
-      "period_to_t2_days": null,
-      "period_to_sl_days": null,
-      "period_total_days": 20,
-      "t1_hit_date": "2026-12-22",
-      "t1_hit_day": 20,
-      "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
-    },
-    {
-      "key": "PRESTIGE_2026-11-24",
-      "symbol": "PRESTIGE",
-      "scan_date": "2026-11-24",
-      "score": 65,
-      "entry": 1687.0,
-      "sl": 1631.3,
-      "target1": 1798.4,
-      "target2": 1854.1,
-      "regime": "BULLISH (risk-on)",
-      "hold_period_est": "5-8 days",
-      "target_method": "R:R 1:2",
-      "outcome": "T2_HIT",
-      "exit_price": 1854.1,
-      "exit_date": "2026-11-27",
-      "days_held": 3,
-      "return_pct": 9.91,
-      "max_gain_pct": 10.07,
-      "max_drawdown_pct": -1.39,
-      "period_to_t1_days": 2,
-      "period_to_t2_days": 3,
-      "period_to_sl_days": null,
-      "period_total_days": 3,
-      "t1_hit_date": "2026-11-26",
-      "t1_hit_day": 2,
-      "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
-    },
-    {
-      "key": "DABUR_2026-11-24",
-      "symbol": "DABUR",
-      "scan_date": "2026-11-24",
-      "score": 64,
-      "entry": 399.0,
-      "sl": 385.55,
-      "target1": 419.18,
-      "target2": 428.87,
-      "regime": "BULLISH (risk-on)",
-      "hold_period_est": "1-2 weeks",
-      "target_method": "52W High + Weekly R2 + Fib 1.272 + Weekly R3",
-      "outcome": "T2_HIT",
-      "exit_price": 428.87,
-      "exit_date": "2026-11-25",
-      "days_held": 1,
-      "return_pct": 7.49,
-      "max_gain_pct": 8.65,
-      "max_drawdown_pct": 0.0,
-      "period_to_t1_days": 1,
-      "period_to_t2_days": 1,
-      "period_to_sl_days": null,
-      "period_total_days": 1,
-      "t1_hit_date": "2026-11-25",
-      "t1_hit_day": 1,
-      "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
-    },
-    {
-      "key": "PERSISTENT_2026-11-24",
-      "symbol": "PERSISTENT",
-      "scan_date": "2026-11-24",
-      "score": 62,
-      "entry": 6282.5,
-      "sl": 6020.88,
-      "target1": 6805.74,
-      "target2": 7067.36,
-      "regime": "BULLISH (risk-on)",
-      "hold_period_est": "3-4 weeks",
-      "target_method": "R:R 1:2",
-      "outcome": "EXPIRED",
-      "exit_price": 6325.0,
-      "exit_date": "2026-12-22",
-      "days_held": 20,
-      "return_pct": 0.68,
-      "max_gain_pct": 3.54,
-      "max_drawdown_pct": -2.9,
-      "period_to_t1_days": null,
-      "period_to_t2_days": null,
-      "period_to_sl_days": null,
-      "period_total_days": 20,
-      "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
-    },
-    {
-      "key": "DLF_2026-11-24",
-      "symbol": "DLF",
-      "scan_date": "2026-11-24",
-      "score": 61,
-      "entry": 794.1,
-      "sl": 766.8,
-      "target1": 843.25,
-      "target2": 867.82,
-      "regime": "BULLISH (risk-on)",
-      "hold_period_est": "5-8 days",
-      "target_method": "R:R 1:2",
-      "outcome": "EXPIRED",
-      "exit_price": 787.1,
-      "exit_date": "2026-12-22",
-      "days_held": 20,
-      "return_pct": -0.88,
-      "max_gain_pct": 2.76,
-      "max_drawdown_pct": -3.0,
-      "period_to_t1_days": null,
-      "period_to_t2_days": null,
-      "period_to_sl_days": null,
-      "period_total_days": 20,
-      "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
-    },
-    {
-      "key": "FINEORG_2026-11-24",
-      "symbol": "FINEORG",
-      "scan_date": "2026-11-24",
-      "score": 60,
-      "entry": 5602.5,
-      "sl": 5346.81,
-      "target1": 6113.88,
-      "target2": 6369.57,
-      "regime": "BULLISH (risk-on)",
-      "hold_period_est": "3-4 weeks",
-      "target_method": "R:R 1:2",
-      "outcome": "T2_HIT",
-      "exit_price": 6369.57,
-      "exit_date": "2026-12-08",
-      "days_held": 10,
-      "return_pct": 13.69,
-      "max_gain_pct": 15.99,
-      "max_drawdown_pct": -1.51,
-      "period_to_t1_days": 8,
-      "period_to_t2_days": 10,
-      "period_to_sl_days": null,
-      "period_total_days": 10,
-      "t1_hit_date": "2026-12-04",
-      "t1_hit_day": 8,
-      "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
-    },
     {
       "key": "DABUR_2026-11-25",
       "symbol": "DABUR",
@@ -246,7 +54,7 @@
       "period_to_sl_days": 3,
       "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "HINDUNILVR_2026-11-25",
@@ -274,7 +82,7 @@
       "t1_hit_date": "2026-12-08",
       "t1_hit_day": 9,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "GODREJCP_2026-11-25",
@@ -300,7 +108,7 @@
       "period_to_sl_days": 2,
       "period_total_days": 2,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "APOLLOTYRE_2026-11-25",
@@ -326,7 +134,7 @@
       "period_to_sl_days": 5,
       "period_total_days": 5,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "BRITANNIA_2026-11-25",
@@ -352,7 +160,7 @@
       "period_to_sl_days": 5,
       "period_total_days": 5,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "TATACONSUM_2026-11-25",
@@ -378,7 +186,7 @@
       "period_to_sl_days": 3,
       "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "HDFCLIFE_2026-11-25",
@@ -404,7 +212,7 @@
       "period_to_sl_days": 6,
       "period_total_days": 6,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "TRENT_2026-11-25",
@@ -430,7 +238,7 @@
       "period_to_sl_days": 13,
       "period_total_days": 13,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "ENDURANCE_2026-11-25",
@@ -456,7 +264,7 @@
       "period_to_sl_days": 6,
       "period_total_days": 6,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "COLPAL_2026-11-25",
@@ -482,7 +290,7 @@
       "period_to_sl_days": 6,
       "period_total_days": 6,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "PRESTIGE_2026-11-26",
@@ -508,7 +316,7 @@
       "period_to_sl_days": 6,
       "period_total_days": 6,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "MCX_2026-11-26",
@@ -522,19 +330,19 @@
       "regime": "BULLISH (risk-on)",
       "hold_period_est": "5-8 days",
       "target_method": "R:R 1:2",
-      "outcome": "ACTIVE",
-      "exit_price": 3995.0,
-      "exit_date": "2026-12-23",
-      "days_held": 19,
-      "return_pct": 3.9,
+      "outcome": "EXPIRED",
+      "exit_price": 3940.0,
+      "exit_date": "2026-12-24",
+      "days_held": 20,
+      "return_pct": 2.47,
       "max_gain_pct": 8.68,
       "max_drawdown_pct": -0.23,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 19,
+      "period_total_days": 20,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "BRITANNIA_2026-11-26",
@@ -560,7 +368,7 @@
       "period_to_sl_days": 3,
       "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "LODHA_2026-11-26",
@@ -586,7 +394,7 @@
       "period_to_sl_days": 6,
       "period_total_days": 6,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "OBEROIRLTY_2026-11-26",
@@ -612,7 +420,7 @@
       "period_to_sl_days": 15,
       "period_total_days": 15,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "TCS_2026-11-26",
@@ -638,7 +446,7 @@
       "period_to_sl_days": 4,
       "period_total_days": 4,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "BRIGADE_2026-11-26",
@@ -664,7 +472,7 @@
       "period_to_sl_days": 11,
       "period_total_days": 11,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "HCLTECH_2026-11-26",
@@ -690,7 +498,7 @@
       "period_to_sl_days": 4,
       "period_total_days": 4,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "MARICO_2026-11-26",
@@ -704,19 +512,19 @@
       "regime": "BULLISH (risk-on)",
       "hold_period_est": "5-8 days",
       "target_method": "Weekly R3 + Fib 1.272 + Fib 1.618 + Fib 2.0",
-      "outcome": "ACTIVE",
-      "exit_price": 961.15,
-      "exit_date": "2026-12-23",
-      "days_held": 19,
-      "return_pct": 2.5,
+      "outcome": "EXPIRED",
+      "exit_price": 950.0,
+      "exit_date": "2026-12-24",
+      "days_held": 20,
+      "return_pct": 1.31,
       "max_gain_pct": 3.65,
       "max_drawdown_pct": -2.4,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 19,
+      "period_total_days": 20,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "LAURUSLABS_2026-11-26",
@@ -744,7 +552,7 @@
       "t1_hit_date": "2026-12-07",
       "t1_hit_day": 7,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "IDEAFORGE_2026-11-27",
@@ -772,7 +580,7 @@
       "t1_hit_date": "2026-12-03",
       "t1_hit_day": 4,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "BEML_2026-11-27",
@@ -787,20 +595,20 @@
       "hold_period_est": "1-2 weeks",
       "target_method": "52W High + Fib 1.618 + Fib 2.0",
       "outcome": "T1_HIT",
-      "exit_price": 2428.7,
-      "exit_date": "2026-12-23",
-      "days_held": 18,
-      "return_pct": 4.01,
+      "exit_price": 2383.5,
+      "exit_date": "2026-12-24",
+      "days_held": 19,
+      "return_pct": 2.07,
       "max_gain_pct": 11.64,
       "max_drawdown_pct": -3.38,
       "period_to_t1_days": 7,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 18,
+      "period_total_days": 19,
       "t1_hit_date": "2026-12-08",
       "t1_hit_day": 7,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "OBEROIRLTY_2026-11-27",
@@ -826,7 +634,7 @@
       "period_to_sl_days": 16,
       "period_total_days": 16,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "BANKINDIA_2026-11-27",
@@ -854,7 +662,7 @@
       "t1_hit_date": "2026-12-07",
       "t1_hit_day": 6,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "BEL_2026-11-27",
@@ -869,20 +677,20 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "52W High + Resistance (2x) + Weekly R3 + Fib 1.0",
       "outcome": "T1_HIT",
-      "exit_price": 423.95,
-      "exit_date": "2026-12-23",
-      "days_held": 18,
-      "return_pct": 3.33,
+      "exit_price": 412.4,
+      "exit_date": "2026-12-24",
+      "days_held": 19,
+      "return_pct": 0.51,
       "max_gain_pct": 5.01,
       "max_drawdown_pct": -1.97,
       "period_to_t1_days": 11,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 18,
+      "period_total_days": 19,
       "t1_hit_date": "2026-12-14",
       "t1_hit_day": 11,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "DATAPATTNS_2026-11-27",
@@ -910,7 +718,7 @@
       "t1_hit_date": "2026-12-08",
       "t1_hit_day": 7,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "BALKRISIND_2026-11-30",
@@ -936,7 +744,7 @@
       "period_to_sl_days": 2,
       "period_total_days": 2,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "HAL_2026-11-30",
@@ -964,7 +772,7 @@
       "t1_hit_date": "2026-12-10",
       "t1_hit_day": 8,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "SOBHA_2026-11-30",
@@ -990,7 +798,7 @@
       "period_to_sl_days": 5,
       "period_total_days": 5,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "OBEROIRLTY_2026-11-30",
@@ -1016,7 +824,7 @@
       "period_to_sl_days": 4,
       "period_total_days": 4,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "LTTS_2026-11-30",
@@ -1031,20 +839,20 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "Weekly R3 + Fib 1.0 + Measured Move + Fib 1.272",
       "outcome": "T1_HIT",
-      "exit_price": 4694.1,
-      "exit_date": "2026-12-23",
-      "days_held": 17,
-      "return_pct": 5.85,
+      "exit_price": 4543.8,
+      "exit_date": "2026-12-24",
+      "days_held": 18,
+      "return_pct": 2.46,
       "max_gain_pct": 7.52,
       "max_drawdown_pct": -2.94,
       "period_to_t1_days": 16,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 17,
+      "period_total_days": 18,
       "t1_hit_date": "2026-12-22",
       "t1_hit_day": 16,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "LUPIN_2026-11-30",
@@ -1072,7 +880,7 @@
       "t1_hit_date": "2026-12-18",
       "t1_hit_day": 14,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "SBILIFE_2026-11-30",
@@ -1098,7 +906,7 @@
       "period_to_sl_days": 5,
       "period_total_days": 5,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "IDEAFORGE_2026-11-30",
@@ -1113,20 +921,20 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "R:R 1:2",
       "outcome": "T1_HIT",
-      "exit_price": 907.15,
-      "exit_date": "2026-12-23",
-      "days_held": 17,
-      "return_pct": 9.69,
+      "exit_price": 904.5,
+      "exit_date": "2026-12-24",
+      "days_held": 18,
+      "return_pct": 9.37,
       "max_gain_pct": 14.98,
       "max_drawdown_pct": -1.28,
       "period_to_t1_days": 7,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 17,
+      "period_total_days": 18,
       "t1_hit_date": "2026-12-09",
       "t1_hit_day": 7,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "DMART_2026-11-30",
@@ -1152,7 +960,7 @@
       "period_to_sl_days": 6,
       "period_total_days": 6,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "INFY_2026-11-30",
@@ -1178,7 +986,7 @@
       "period_to_sl_days": 12,
       "period_total_days": 12,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "SCHAEFFLER_2026-12-01",
@@ -1204,7 +1012,7 @@
       "period_to_sl_days": 2,
       "period_total_days": 2,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "ZENTEC_2026-12-01",
@@ -1219,20 +1027,20 @@
       "hold_period_est": "3-4 weeks",
       "target_method": "R:R 1:2",
       "outcome": "T1_HIT",
-      "exit_price": 1975.1,
-      "exit_date": "2026-12-23",
-      "days_held": 16,
-      "return_pct": 3.41,
+      "exit_price": 1895.8,
+      "exit_date": "2026-12-24",
+      "days_held": 17,
+      "return_pct": -0.74,
       "max_gain_pct": 11.2,
       "max_drawdown_pct": -4.17,
       "period_to_t1_days": 6,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 16,
+      "period_total_days": 17,
       "t1_hit_date": "2026-12-09",
       "t1_hit_day": 6,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "SASKEN_2026-12-01",
@@ -1260,7 +1068,7 @@
       "t1_hit_date": "2026-12-07",
       "t1_hit_day": 4,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "HAL_2026-12-01",
@@ -1288,7 +1096,7 @@
       "t1_hit_date": "2026-12-21",
       "t1_hit_day": 14,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "ICICIPRULI_2026-12-01",
@@ -1314,7 +1122,7 @@
       "period_to_sl_days": 3,
       "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "SOBHA_2026-12-01",
@@ -1340,7 +1148,7 @@
       "period_to_sl_days": 3,
       "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "MTARTECH_2026-12-01",
@@ -1355,18 +1163,18 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "Fib 2.618 + Vol Profile + Resistance (2x) + 52W High",
       "outcome": "ACTIVE",
-      "exit_price": 7380.0,
-      "exit_date": "2026-12-23",
-      "days_held": 16,
-      "return_pct": 4.72,
+      "exit_price": 7366.5,
+      "exit_date": "2026-12-24",
+      "days_held": 17,
+      "return_pct": 4.53,
       "max_gain_pct": 6.42,
       "max_drawdown_pct": -3.48,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 16,
+      "period_total_days": 17,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "KOTAKBANK_2026-12-01",
@@ -1392,7 +1200,7 @@
       "period_to_sl_days": 8,
       "period_total_days": 8,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "PARAS_2026-12-01",
@@ -1420,7 +1228,7 @@
       "t1_hit_date": "2026-12-04",
       "t1_hit_day": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "TRENT_2026-12-02",
@@ -1446,7 +1254,7 @@
       "period_to_sl_days": 3,
       "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "MTARTECH_2026-12-02",
@@ -1461,18 +1269,18 @@
       "hold_period_est": "5-8 days",
       "target_method": "Fib 2.618 + Vol Profile + Resistance (2x) + 52W High",
       "outcome": "ACTIVE",
-      "exit_price": 7380.0,
-      "exit_date": "2026-12-23",
-      "days_held": 15,
-      "return_pct": 4.26,
+      "exit_price": 7366.5,
+      "exit_date": "2026-12-24",
+      "days_held": 16,
+      "return_pct": 4.07,
       "max_gain_pct": 5.6,
       "max_drawdown_pct": -3.9,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 15,
+      "period_total_days": 16,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "METROPOLIS_2026-12-02",
@@ -1487,18 +1295,18 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 662.0,
-      "exit_date": "2026-12-23",
-      "days_held": 15,
-      "return_pct": 7.56,
+      "exit_price": 631.8,
+      "exit_date": "2026-12-24",
+      "days_held": 16,
+      "return_pct": 2.66,
       "max_gain_pct": 9.51,
       "max_drawdown_pct": -2.01,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 15,
+      "period_total_days": 16,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "FORTIS_2026-12-03",
@@ -1513,18 +1321,18 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "Fib 1.272 + Resistance (2x) + 52W High + Fib 1.618",
       "outcome": "ACTIVE",
-      "exit_price": 906.0,
-      "exit_date": "2026-12-23",
-      "days_held": 14,
-      "return_pct": 3.55,
-      "max_gain_pct": 4.87,
+      "exit_price": 907.6,
+      "exit_date": "2026-12-24",
+      "days_held": 15,
+      "return_pct": 3.73,
+      "max_gain_pct": 6.51,
       "max_drawdown_pct": -2.28,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 14,
+      "period_total_days": 15,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "AUROPHARMA_2026-12-03",
@@ -1539,20 +1347,20 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "Weekly R3 + Fib 1.0 + Measured Move + Fib 1.272",
       "outcome": "T1_HIT",
-      "exit_price": 1938.0,
-      "exit_date": "2026-12-23",
-      "days_held": 14,
-      "return_pct": 3.25,
+      "exit_price": 1928.5,
+      "exit_date": "2026-12-24",
+      "days_held": 15,
+      "return_pct": 2.74,
       "max_gain_pct": 5.38,
       "max_drawdown_pct": -1.15,
       "period_to_t1_days": 12,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 14,
+      "period_total_days": 15,
       "t1_hit_date": "2026-12-21",
       "t1_hit_day": 12,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "FINEORG_2026-12-03",
@@ -1580,7 +1388,7 @@
       "t1_hit_date": "2026-12-08",
       "t1_hit_day": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "UNOMINDA_2026-12-03",
@@ -1606,7 +1414,7 @@
       "period_to_sl_days": 12,
       "period_total_days": 12,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "BIOCON_2026-12-03",
@@ -1634,7 +1442,7 @@
       "t1_hit_date": "2026-12-11",
       "t1_hit_day": 6,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "NETWEB_2026-12-03",
@@ -1649,18 +1457,18 @@
       "hold_period_est": "3-4 weeks",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 4369.2,
-      "exit_date": "2026-12-23",
-      "days_held": 14,
-      "return_pct": -2.32,
+      "exit_price": 4275.6,
+      "exit_date": "2026-12-24",
+      "days_held": 15,
+      "return_pct": -4.41,
       "max_gain_pct": 2.57,
       "max_drawdown_pct": -5.13,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 14,
+      "period_total_days": 15,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "CHALET_2026-12-03",
@@ -1675,18 +1483,18 @@
       "hold_period_est": "1-2 weeks",
       "target_method": "Resistance (2x) + 52W High + Fib 1.272 + Weekly R2",
       "outcome": "ACTIVE",
-      "exit_price": 938.3,
-      "exit_date": "2026-12-23",
-      "days_held": 14,
-      "return_pct": 4.85,
+      "exit_price": 926.65,
+      "exit_date": "2026-12-24",
+      "days_held": 15,
+      "return_pct": 3.55,
       "max_gain_pct": 5.6,
       "max_drawdown_pct": -3.39,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 14,
+      "period_total_days": 15,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "CIPLA_2026-12-03",
@@ -1701,20 +1509,20 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "52W High + Weekly R1 + Fib 1.272 + Weekly R2",
       "outcome": "T1_HIT",
-      "exit_price": 1564.5,
-      "exit_date": "2026-12-23",
-      "days_held": 14,
-      "return_pct": 7.16,
+      "exit_price": 1536.6,
+      "exit_date": "2026-12-24",
+      "days_held": 15,
+      "return_pct": 5.25,
       "max_gain_pct": 9.24,
       "max_drawdown_pct": -0.82,
       "period_to_t1_days": 7,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 14,
+      "period_total_days": 15,
       "t1_hit_date": "2026-12-14",
       "t1_hit_day": 7,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "SRF_2026-12-03",
@@ -1740,7 +1548,7 @@
       "period_to_sl_days": 13,
       "period_total_days": 13,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "IDEAFORGE_2026-12-03",
@@ -1766,7 +1574,7 @@
       "period_to_sl_days": 8,
       "period_total_days": 8,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "FLUOROCHEM_2026-12-04",
@@ -1781,20 +1589,20 @@
       "hold_period_est": "3-4 weeks",
       "target_method": "R:R 1:2",
       "outcome": "T1_HIT",
-      "exit_price": 5614.2,
-      "exit_date": "2026-12-23",
-      "days_held": 13,
-      "return_pct": 8.41,
+      "exit_price": 5549.2,
+      "exit_date": "2026-12-24",
+      "days_held": 14,
+      "return_pct": 7.15,
       "max_gain_pct": 11.03,
       "max_drawdown_pct": 0.0,
       "period_to_t1_days": 5,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 13,
+      "period_total_days": 14,
       "t1_hit_date": "2026-12-11",
       "t1_hit_day": 5,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "CIPLA_2026-12-04",
@@ -1809,20 +1617,20 @@
       "hold_period_est": "1-2 weeks",
       "target_method": "Fib 1.272 + Weekly R2 + Fib 1.618 + Weekly R3",
       "outcome": "T1_HIT",
-      "exit_price": 1564.5,
-      "exit_date": "2026-12-23",
-      "days_held": 13,
-      "return_pct": 5.9,
+      "exit_price": 1536.6,
+      "exit_date": "2026-12-24",
+      "days_held": 14,
+      "return_pct": 4.01,
       "max_gain_pct": 7.96,
       "max_drawdown_pct": -0.63,
       "period_to_t1_days": 10,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 13,
+      "period_total_days": 14,
       "t1_hit_date": "2026-12-18",
       "t1_hit_day": 10,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "RBLBANK_2026-12-04",
@@ -1837,18 +1645,18 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "Vol Profile + Weekly R3 + Fib 1.272 + Resistance (4x)",
       "outcome": "ACTIVE",
-      "exit_price": 409.4,
-      "exit_date": "2026-12-23",
-      "days_held": 13,
-      "return_pct": 0.1,
+      "exit_price": 415.5,
+      "exit_date": "2026-12-24",
+      "days_held": 14,
+      "return_pct": 1.59,
       "max_gain_pct": 4.13,
       "max_drawdown_pct": -3.51,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 13,
+      "period_total_days": 14,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "SUMICHEM_2026-12-04",
@@ -1874,7 +1682,7 @@
       "period_to_sl_days": 7,
       "period_total_days": 7,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "STARHEALTH_2026-12-04",
@@ -1889,20 +1697,20 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "52W High + Fib 1.272 + Weekly R3 + Fib 1.618",
       "outcome": "T1_HIT",
-      "exit_price": 635.9,
-      "exit_date": "2026-12-23",
-      "days_held": 13,
-      "return_pct": 7.43,
+      "exit_price": 639.75,
+      "exit_date": "2026-12-24",
+      "days_held": 14,
+      "return_pct": 8.08,
       "max_gain_pct": 9.14,
       "max_drawdown_pct": -1.39,
       "period_to_t1_days": 2,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 13,
+      "period_total_days": 14,
       "t1_hit_date": "2026-12-08",
       "t1_hit_day": 2,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "BANKBARODA_2026-12-04",
@@ -1917,18 +1725,18 @@
       "hold_period_est": "5-8 days",
       "target_method": "Weekly R2 + Weekly R3 + Fib 1.272 + Fib 1.618",
       "outcome": "ACTIVE",
-      "exit_price": 294.7,
-      "exit_date": "2026-12-23",
-      "days_held": 13,
-      "return_pct": 1.8,
+      "exit_price": 294.5,
+      "exit_date": "2026-12-24",
+      "days_held": 14,
+      "return_pct": 1.73,
       "max_gain_pct": 4.7,
       "max_drawdown_pct": -2.73,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 13,
+      "period_total_days": 14,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "HINDUNILVR_2026-12-04",
@@ -1942,19 +1750,19 @@
       "regime": "BULLISH (risk-on)",
       "hold_period_est": "1-2 weeks",
       "target_method": "52W High + Weekly R2 + Weekly R3",
-      "outcome": "ACTIVE",
-      "exit_price": 2189.0,
-      "exit_date": "2026-12-23",
-      "days_held": 13,
-      "return_pct": -0.89,
+      "outcome": "SL_HIT",
+      "exit_price": 2132.82,
+      "exit_date": "2026-12-24",
+      "days_held": 14,
+      "return_pct": -3.44,
       "max_gain_pct": 2.87,
-      "max_drawdown_pct": -3.43,
+      "max_drawdown_pct": -4.22,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
-      "period_to_sl_days": null,
-      "period_total_days": 13,
+      "period_to_sl_days": 14,
+      "period_total_days": 14,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "PETRONET_2026-12-04",
@@ -1980,7 +1788,7 @@
       "period_to_sl_days": 7,
       "period_total_days": 7,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "BANKINDIA_2026-12-04",
@@ -2006,7 +1814,7 @@
       "period_to_sl_days": 11,
       "period_total_days": 11,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "HDFCBANK_2026-12-04",
@@ -2021,18 +1829,18 @@
       "hold_period_est": "1-2 weeks",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 865.0,
-      "exit_date": "2026-12-23",
-      "days_held": 13,
-      "return_pct": -0.12,
+      "exit_price": 859.8,
+      "exit_date": "2026-12-24",
+      "days_held": 14,
+      "return_pct": -0.72,
       "max_gain_pct": 2.34,
       "max_drawdown_pct": -2.08,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 13,
+      "period_total_days": 14,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "TECHM_2026-12-07",
@@ -2058,7 +1866,7 @@
       "period_to_sl_days": 8,
       "period_total_days": 8,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "HCLTECH_2026-12-07",
@@ -2084,7 +1892,7 @@
       "period_to_sl_days": 8,
       "period_total_days": 8,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "BECTORFOOD_2026-12-07",
@@ -2110,7 +1918,7 @@
       "period_to_sl_days": 3,
       "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "COFORGE_2026-12-07",
@@ -2125,18 +1933,18 @@
       "hold_period_est": "3-4 weeks",
       "target_method": "Fib 1.618 + Weekly R3 + Fib 2.0 + Fib 2.618",
       "outcome": "ACTIVE",
-      "exit_price": 2288.0,
-      "exit_date": "2026-12-23",
-      "days_held": 12,
-      "return_pct": 1.85,
+      "exit_price": 2180.0,
+      "exit_date": "2026-12-24",
+      "days_held": 13,
+      "return_pct": -2.96,
       "max_gain_pct": 4.74,
-      "max_drawdown_pct": -1.93,
+      "max_drawdown_pct": -3.03,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 12,
+      "period_total_days": 13,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "TCS_2026-12-07",
@@ -2162,7 +1970,7 @@
       "period_to_sl_days": 8,
       "period_total_days": 8,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "PERSISTENT_2026-12-07",
@@ -2188,7 +1996,7 @@
       "period_to_sl_days": 4,
       "period_total_days": 4,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "FLUOROCHEM_2026-12-07",
@@ -2203,18 +2011,18 @@
       "hold_period_est": "3-4 weeks",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 5614.2,
-      "exit_date": "2026-12-23",
-      "days_held": 12,
-      "return_pct": 4.26,
+      "exit_price": 5549.2,
+      "exit_date": "2026-12-24",
+      "days_held": 13,
+      "return_pct": 3.05,
       "max_gain_pct": 6.78,
       "max_drawdown_pct": -0.93,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 12,
+      "period_total_days": 13,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "LTTS_2026-12-07",
@@ -2229,18 +2037,18 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 4694.1,
-      "exit_date": "2026-12-23",
-      "days_held": 12,
-      "return_pct": 4.29,
+      "exit_price": 4543.8,
+      "exit_date": "2026-12-24",
+      "days_held": 13,
+      "return_pct": 0.95,
       "max_gain_pct": 5.93,
       "max_drawdown_pct": -2.91,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 12,
+      "period_total_days": 13,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "SYNGENE_2026-12-07",
@@ -2266,7 +2074,7 @@
       "period_to_sl_days": 4,
       "period_total_days": 4,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "SASKEN_2026-12-07",
@@ -2294,7 +2102,7 @@
       "t1_hit_date": "2026-12-21",
       "t1_hit_day": 10,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "HCLTECH_2026-12-08",
@@ -2320,7 +2128,7 @@
       "period_to_sl_days": 6,
       "period_total_days": 6,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "INFY_2026-12-08",
@@ -2346,7 +2154,7 @@
       "period_to_sl_days": 4,
       "period_total_days": 4,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "TECHM_2026-12-08",
@@ -2360,19 +2168,19 @@
       "regime": "BULLISH (risk-on)",
       "hold_period_est": "2-3 weeks",
       "target_method": "R:R 1:2",
-      "outcome": "ACTIVE",
-      "exit_price": 924.1,
-      "exit_date": "2026-12-23",
-      "days_held": 11,
-      "return_pct": -3.35,
+      "outcome": "SL_HIT",
+      "exit_price": 911.6,
+      "exit_date": "2026-12-24",
+      "days_held": 12,
+      "return_pct": -4.65,
       "max_gain_pct": 2.38,
-      "max_drawdown_pct": -4.09,
+      "max_drawdown_pct": -7.24,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
-      "period_to_sl_days": null,
-      "period_total_days": 11,
+      "period_to_sl_days": 12,
+      "period_total_days": 12,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "ZENSARTECH_2026-12-08",
@@ -2398,7 +2206,7 @@
       "period_to_sl_days": 6,
       "period_total_days": 6,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "FORTIS_2026-12-08",
@@ -2413,18 +2221,18 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "Weekly R1 + Fib 1.272 + 52W High + Weekly R2",
       "outcome": "ACTIVE",
-      "exit_price": 906.0,
-      "exit_date": "2026-12-23",
-      "days_held": 11,
-      "return_pct": 2.31,
-      "max_gain_pct": 3.55,
+      "exit_price": 907.6,
+      "exit_date": "2026-12-24",
+      "days_held": 12,
+      "return_pct": 2.49,
+      "max_gain_pct": 5.24,
       "max_drawdown_pct": -1.91,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 11,
+      "period_total_days": 12,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "BHARATFORG_2026-12-08",
@@ -2450,7 +2258,7 @@
       "period_to_sl_days": 3,
       "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "DRREDDY_2026-12-08",
@@ -2476,7 +2284,7 @@
       "period_to_sl_days": 3,
       "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "BECTORFOOD_2026-12-08",
@@ -2502,7 +2310,7 @@
       "period_to_sl_days": 2,
       "period_total_days": 2,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "COFORGE_2026-12-08",
@@ -2517,18 +2325,18 @@
       "hold_period_est": "3-4 weeks",
       "target_method": "52W High + Fib 1.618 + Weekly R3 + Fib 2.0",
       "outcome": "ACTIVE",
-      "exit_price": 2288.0,
-      "exit_date": "2026-12-23",
-      "days_held": 11,
-      "return_pct": 1.58,
+      "exit_price": 2180.0,
+      "exit_date": "2026-12-24",
+      "days_held": 12,
+      "return_pct": -3.22,
       "max_gain_pct": 4.46,
-      "max_drawdown_pct": -2.19,
+      "max_drawdown_pct": -3.29,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 11,
+      "period_total_days": 12,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "STARHEALTH_2026-12-08",
@@ -2554,7 +2362,7 @@
       "period_to_sl_days": 4,
       "period_total_days": 4,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "TECHM_2026-12-09",
@@ -2580,7 +2388,7 @@
       "period_to_sl_days": 6,
       "period_total_days": 6,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "TATAELXSI_2026-12-09",
@@ -2606,7 +2414,7 @@
       "period_to_sl_days": 2,
       "period_total_days": 2,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "KPITTECH_2026-12-09",
@@ -2632,7 +2440,7 @@
       "period_to_sl_days": 3,
       "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "SASKEN_2026-12-09",
@@ -2647,18 +2455,18 @@
       "hold_period_est": "5-8 days",
       "target_method": "52W High + Fib 1.618 + Fib 2.0",
       "outcome": "ACTIVE",
-      "exit_price": 2168.6,
-      "exit_date": "2026-12-23",
-      "days_held": 10,
-      "return_pct": -0.56,
+      "exit_price": 2169.5,
+      "exit_date": "2026-12-24",
+      "days_held": 11,
+      "return_pct": -0.52,
       "max_gain_pct": 8.62,
       "max_drawdown_pct": -5.18,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 10,
+      "period_total_days": 11,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "MAHABANK_2026-12-09",
@@ -2684,7 +2492,7 @@
       "period_to_sl_days": 5,
       "period_total_days": 5,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "ZENSARTECH_2026-12-09",
@@ -2710,7 +2518,7 @@
       "period_to_sl_days": 3,
       "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "HCLTECH_2026-12-09",
@@ -2736,7 +2544,7 @@
       "period_to_sl_days": 3,
       "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "360ONE_2026-12-09",
@@ -2762,7 +2570,7 @@
       "period_to_sl_days": 9,
       "period_total_days": 9,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "NAUKRI_2026-12-09",
@@ -2788,7 +2596,7 @@
       "period_to_sl_days": 7,
       "period_total_days": 7,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "PETRONET_2026-12-09",
@@ -2814,7 +2622,7 @@
       "period_to_sl_days": 4,
       "period_total_days": 4,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "ZYDUSLIFE_2026-12-10",
@@ -2829,20 +2637,20 @@
       "hold_period_est": "3-4 weeks",
       "target_method": "52W High + Weekly R3 + Fib 2.0 + Fib 2.618",
       "outcome": "T1_HIT",
-      "exit_price": 1331.5,
-      "exit_date": "2026-12-23",
-      "days_held": 9,
-      "return_pct": 6.48,
+      "exit_price": 1310.2,
+      "exit_date": "2026-12-24",
+      "days_held": 10,
+      "return_pct": 4.77,
       "max_gain_pct": 8.52,
       "max_drawdown_pct": -0.99,
       "period_to_t1_days": 5,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 9,
+      "period_total_days": 10,
       "t1_hit_date": "2026-12-17",
       "t1_hit_day": 5,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "UBL_2026-12-10",
@@ -2868,7 +2676,7 @@
       "period_to_sl_days": 7,
       "period_total_days": 7,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "BIOCON_2026-12-10",
@@ -2896,7 +2704,7 @@
       "t1_hit_date": "2026-12-15",
       "t1_hit_day": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "360ONE_2026-12-10",
@@ -2911,18 +2719,18 @@
       "hold_period_est": "1-2 weeks",
       "target_method": "Weekly R2 + 52W High + Fib 1.618 + Weekly R3",
       "outcome": "ACTIVE",
-      "exit_price": 1262.0,
-      "exit_date": "2026-12-23",
-      "days_held": 9,
-      "return_pct": -0.28,
+      "exit_price": 1233.7,
+      "exit_date": "2026-12-24",
+      "days_held": 10,
+      "return_pct": -2.52,
       "max_gain_pct": 2.47,
       "max_drawdown_pct": -3.15,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 9,
+      "period_total_days": 10,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "GAIL_2026-12-10",
@@ -2948,7 +2756,7 @@
       "period_to_sl_days": 3,
       "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "APOLLOTYRE_2026-12-10",
@@ -2963,18 +2771,18 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 439.6,
-      "exit_date": "2026-12-23",
-      "days_held": 9,
-      "return_pct": 1.03,
+      "exit_price": 440.5,
+      "exit_date": "2026-12-24",
+      "days_held": 10,
+      "return_pct": 1.24,
       "max_gain_pct": 6.81,
       "max_drawdown_pct": -2.78,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 9,
+      "period_total_days": 10,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "APOLLOTYRE_2026-12-11",
@@ -3000,7 +2808,7 @@
       "period_to_sl_days": 4,
       "period_total_days": 4,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "INDIGO_2026-12-11",
@@ -3026,7 +2834,7 @@
       "period_to_sl_days": 5,
       "period_total_days": 5,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "PIDILITIND_2026-12-11",
@@ -3052,7 +2860,7 @@
       "period_to_sl_days": 7,
       "period_total_days": 7,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "AXISBANK_2026-12-11",
@@ -3078,7 +2886,7 @@
       "period_to_sl_days": 5,
       "period_total_days": 5,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "ENDURANCE_2026-12-11",
@@ -3093,20 +2901,20 @@
       "hold_period_est": "3-4 weeks",
       "target_method": "R:R 1:2",
       "outcome": "T1_HIT",
-      "exit_price": 2910.6,
-      "exit_date": "2026-12-23",
-      "days_held": 8,
-      "return_pct": 5.44,
+      "exit_price": 2856.7,
+      "exit_date": "2026-12-24",
+      "days_held": 9,
+      "return_pct": 3.49,
       "max_gain_pct": 11.12,
       "max_drawdown_pct": 0.0,
       "period_to_t1_days": 1,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 8,
+      "period_total_days": 9,
       "t1_hit_date": "2026-12-14",
       "t1_hit_day": 1,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "ZYDUSLIFE_2026-12-11",
@@ -3121,20 +2929,20 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "R:R 1:2",
       "outcome": "T1_HIT",
-      "exit_price": 1331.5,
-      "exit_date": "2026-12-23",
-      "days_held": 8,
-      "return_pct": 5.88,
+      "exit_price": 1310.2,
+      "exit_date": "2026-12-24",
+      "days_held": 9,
+      "return_pct": 4.18,
       "max_gain_pct": 7.91,
       "max_drawdown_pct": -1.55,
       "period_to_t1_days": 4,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 8,
+      "period_total_days": 9,
       "t1_hit_date": "2026-12-17",
       "t1_hit_day": 4,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "SONACOMS_2026-12-11",
@@ -3149,18 +2957,18 @@
       "hold_period_est": "3-4 weeks",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 978.8,
-      "exit_date": "2026-12-23",
-      "days_held": 8,
-      "return_pct": -0.33,
+      "exit_price": 973.95,
+      "exit_date": "2026-12-24",
+      "days_held": 9,
+      "return_pct": -0.82,
       "max_gain_pct": 3.19,
       "max_drawdown_pct": -2.1,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 8,
+      "period_total_days": 9,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "MAHABANK_2026-12-11",
@@ -3186,7 +2994,7 @@
       "period_to_sl_days": 3,
       "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "CIPLA_2026-12-11",
@@ -3201,20 +3009,20 @@
       "hold_period_est": "3-5 days",
       "target_method": "Weekly R2 + 52W High + Fib 1.618 + Weekly R3",
       "outcome": "T1_HIT",
-      "exit_price": 1564.5,
-      "exit_date": "2026-12-23",
-      "days_held": 8,
-      "return_pct": 4.23,
+      "exit_price": 1536.6,
+      "exit_date": "2026-12-24",
+      "days_held": 9,
+      "return_pct": 2.37,
       "max_gain_pct": 6.26,
       "max_drawdown_pct": -0.14,
       "period_to_t1_days": 5,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 8,
+      "period_total_days": 9,
       "t1_hit_date": "2026-12-18",
       "t1_hit_day": 5,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "APOLLOTYRE_2026-12-14",
@@ -3240,7 +3048,7 @@
       "period_to_sl_days": 2,
       "period_total_days": 2,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "SUNPHARMA_2026-12-14",
@@ -3268,7 +3076,7 @@
       "t1_hit_date": "2026-12-18",
       "t1_hit_day": 4,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "TATACOMM_2026-12-14",
@@ -3294,7 +3102,7 @@
       "period_to_sl_days": 2,
       "period_total_days": 2,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "ANGELONE_2026-12-14",
@@ -3320,7 +3128,7 @@
       "period_to_sl_days": 6,
       "period_total_days": 6,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "ENDURANCE_2026-12-14",
@@ -3335,18 +3143,18 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 2910.6,
-      "exit_date": "2026-12-23",
-      "days_held": 7,
-      "return_pct": -2.12,
+      "exit_price": 2856.7,
+      "exit_date": "2026-12-24",
+      "days_held": 8,
+      "return_pct": -3.93,
       "max_gain_pct": 2.83,
       "max_drawdown_pct": -5.0,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 7,
+      "period_total_days": 8,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "HDFCAMC_2026-12-14",
@@ -3372,7 +3180,7 @@
       "period_to_sl_days": 6,
       "period_total_days": 6,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "MOTILALOFS_2026-12-14",
@@ -3398,7 +3206,7 @@
       "period_to_sl_days": 3,
       "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "M&M_2026-12-14",
@@ -3413,18 +3221,18 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "Weekly R1 + 52W High + Weekly R2 + Weekly R3",
       "outcome": "ACTIVE",
-      "exit_price": 3504.6,
-      "exit_date": "2026-12-23",
-      "days_held": 7,
-      "return_pct": -0.34,
+      "exit_price": 3442.0,
+      "exit_date": "2026-12-24",
+      "days_held": 8,
+      "return_pct": -2.12,
       "max_gain_pct": 0.72,
       "max_drawdown_pct": -3.18,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 7,
+      "period_total_days": 8,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "SUNPHARMA_2026-12-15",
@@ -3439,20 +3247,20 @@
       "hold_period_est": "5-8 days",
       "target_method": "Fib 2.0 + Fib 2.618",
       "outcome": "T1_HIT",
-      "exit_price": 2154.0,
-      "exit_date": "2026-12-23",
-      "days_held": 6,
-      "return_pct": 5.36,
+      "exit_price": 2130.5,
+      "exit_date": "2026-12-24",
+      "days_held": 7,
+      "return_pct": 4.21,
       "max_gain_pct": 6.74,
       "max_drawdown_pct": -1.13,
       "period_to_t1_days": 3,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 6,
+      "period_total_days": 7,
       "t1_hit_date": "2026-12-18",
       "t1_hit_day": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "SANOFI_2026-12-15",
@@ -3478,7 +3286,7 @@
       "period_to_sl_days": 3,
       "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "ENDURANCE_2026-12-15",
@@ -3504,7 +3312,7 @@
       "period_to_sl_days": 4,
       "period_total_days": 4,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "LT_2026-12-15",
@@ -3519,18 +3327,18 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 4285.4,
-      "exit_date": "2026-12-23",
-      "days_held": 6,
-      "return_pct": 0.64,
+      "exit_price": 4220.0,
+      "exit_date": "2026-12-24",
+      "days_held": 7,
+      "return_pct": -0.89,
       "max_gain_pct": 2.48,
-      "max_drawdown_pct": -0.68,
+      "max_drawdown_pct": -1.19,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 6,
+      "period_total_days": 7,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "HDFCLIFE_2026-12-15",
@@ -3556,7 +3364,7 @@
       "period_to_sl_days": 5,
       "period_total_days": 5,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "AXISBANK_2026-12-15",
@@ -3582,7 +3390,7 @@
       "period_to_sl_days": 2,
       "period_total_days": 2,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "CIPLA_2026-12-15",
@@ -3597,18 +3405,18 @@
       "hold_period_est": "3-5 days",
       "target_method": "Weekly R2 + Fib 2.0 + Weekly R3 + Fib 2.618",
       "outcome": "ACTIVE",
-      "exit_price": 1564.5,
-      "exit_date": "2026-12-23",
-      "days_held": 6,
-      "return_pct": 2.29,
+      "exit_price": 1536.6,
+      "exit_date": "2026-12-24",
+      "days_held": 7,
+      "return_pct": 0.46,
       "max_gain_pct": 4.28,
       "max_drawdown_pct": -1.72,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 6,
+      "period_total_days": 7,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "MPHASIS_2026-12-15",
@@ -3634,7 +3442,7 @@
       "period_to_sl_days": 4,
       "period_total_days": 4,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "GLENMARK_2026-12-15",
@@ -3649,20 +3457,20 @@
       "hold_period_est": "3-5 days",
       "target_method": "Weekly R2 + Weekly R3 + Fib 2.0",
       "outcome": "T1_HIT",
-      "exit_price": 3329.3,
-      "exit_date": "2026-12-23",
-      "days_held": 6,
-      "return_pct": 7.55,
+      "exit_price": 3292.8,
+      "exit_date": "2026-12-24",
+      "days_held": 7,
+      "return_pct": 6.37,
       "max_gain_pct": 8.39,
       "max_drawdown_pct": -1.18,
       "period_to_t1_days": 4,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 6,
+      "period_total_days": 7,
       "t1_hit_date": "2026-12-21",
       "t1_hit_day": 4,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "M&M_2026-12-15",
@@ -3688,7 +3496,7 @@
       "period_to_sl_days": 2,
       "period_total_days": 2,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "SUNPHARMA_2026-12-16",
@@ -3703,18 +3511,18 @@
       "hold_period_est": "5-8 days",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 2154.0,
-      "exit_date": "2026-12-23",
-      "days_held": 5,
-      "return_pct": 3.68,
+      "exit_price": 2130.5,
+      "exit_date": "2026-12-24",
+      "days_held": 6,
+      "return_pct": 2.55,
       "max_gain_pct": 5.03,
       "max_drawdown_pct": -0.41,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 5,
+      "period_total_days": 6,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "GLENMARK_2026-12-16",
@@ -3729,18 +3537,18 @@
       "hold_period_est": "5-8 days",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 3329.3,
-      "exit_date": "2026-12-23",
-      "days_held": 5,
-      "return_pct": 6.84,
+      "exit_price": 3292.8,
+      "exit_date": "2026-12-24",
+      "days_held": 6,
+      "return_pct": 5.66,
       "max_gain_pct": 7.67,
       "max_drawdown_pct": -0.36,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 5,
+      "period_total_days": 6,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "LUPIN_2026-12-16",
@@ -3755,20 +3563,20 @@
       "hold_period_est": "5-8 days",
       "target_method": "Fib 1.272 + Fib 1.618 + Fib 2.0",
       "outcome": "T1_HIT",
-      "exit_price": 2153.3,
-      "exit_date": "2026-12-23",
-      "days_held": 5,
-      "return_pct": -0.3,
+      "exit_price": 2122.8,
+      "exit_date": "2026-12-24",
+      "days_held": 6,
+      "return_pct": -1.71,
       "max_gain_pct": 5.8,
-      "max_drawdown_pct": -1.84,
+      "max_drawdown_pct": -2.39,
       "period_to_t1_days": 2,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 5,
+      "period_total_days": 6,
       "t1_hit_date": "2026-12-18",
       "t1_hit_day": 2,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "LT_2026-12-16",
@@ -3783,18 +3591,18 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "52W High + Weekly R3 + Fib 1.272 + Fib 1.618",
       "outcome": "ACTIVE",
-      "exit_price": 4285.4,
-      "exit_date": "2026-12-23",
-      "days_held": 5,
-      "return_pct": -0.08,
+      "exit_price": 4220.0,
+      "exit_date": "2026-12-24",
+      "days_held": 6,
+      "return_pct": -1.6,
       "max_gain_pct": 1.75,
-      "max_drawdown_pct": -1.4,
+      "max_drawdown_pct": -1.9,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 5,
+      "period_total_days": 6,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "DATAPATTNS_2026-12-16",
@@ -3809,18 +3617,18 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "Fib 1.272 + Weekly R2 + Fib 1.618 + Fib 2.0",
       "outcome": "ACTIVE",
-      "exit_price": 5217.6,
-      "exit_date": "2026-12-23",
-      "days_held": 5,
-      "return_pct": 3.32,
-      "max_gain_pct": 5.37,
+      "exit_price": 5225.6,
+      "exit_date": "2026-12-24",
+      "days_held": 6,
+      "return_pct": 3.48,
+      "max_gain_pct": 6.73,
       "max_drawdown_pct": -1.03,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 5,
+      "period_total_days": 6,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "TORNTPHARM_2026-12-16",
@@ -3835,18 +3643,18 @@
       "hold_period_est": "5-8 days",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 5142.5,
-      "exit_date": "2026-12-23",
-      "days_held": 5,
-      "return_pct": -0.83,
+      "exit_price": 5115.0,
+      "exit_date": "2026-12-24",
+      "days_held": 6,
+      "return_pct": -1.36,
       "max_gain_pct": 2.58,
       "max_drawdown_pct": -3.03,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 5,
+      "period_total_days": 6,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "DEEPAKNTR_2026-12-16",
@@ -3872,7 +3680,7 @@
       "period_to_sl_days": 4,
       "period_total_days": 4,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "SANOFI_2026-12-16",
@@ -3898,7 +3706,7 @@
       "period_to_sl_days": 2,
       "period_total_days": 2,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "LUPIN_2026-12-17",
@@ -3924,7 +3732,7 @@
       "period_to_sl_days": 3,
       "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "GLENMARK_2026-12-17",
@@ -3939,18 +3747,18 @@
       "hold_period_est": "3-5 days",
       "target_method": "Fib 2.618",
       "outcome": "ACTIVE",
-      "exit_price": 3329.3,
-      "exit_date": "2026-12-23",
-      "days_held": 4,
-      "return_pct": 0.77,
+      "exit_price": 3292.8,
+      "exit_date": "2026-12-24",
+      "days_held": 5,
+      "return_pct": -0.34,
       "max_gain_pct": 1.55,
       "max_drawdown_pct": -2.54,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 4,
+      "period_total_days": 5,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "POONAWALLA_2026-12-17",
@@ -3965,18 +3773,18 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 541.15,
-      "exit_date": "2026-12-23",
-      "days_held": 4,
-      "return_pct": 0.97,
-      "max_gain_pct": 1.6,
+      "exit_price": 532.2,
+      "exit_date": "2026-12-24",
+      "days_held": 5,
+      "return_pct": -0.7,
+      "max_gain_pct": 2.38,
       "max_drawdown_pct": -3.06,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 4,
+      "period_total_days": 5,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "CHALET_2026-12-17",
@@ -3991,18 +3799,18 @@
       "hold_period_est": "3-4 weeks",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 938.3,
-      "exit_date": "2026-12-23",
-      "days_held": 4,
-      "return_pct": 3.11,
+      "exit_price": 926.65,
+      "exit_date": "2026-12-24",
+      "days_held": 5,
+      "return_pct": 1.83,
       "max_gain_pct": 3.85,
       "max_drawdown_pct": -1.18,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 4,
+      "period_total_days": 5,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "CESC_2026-12-17",
@@ -4016,19 +3824,19 @@
       "regime": "BULLISH (risk-on)",
       "hold_period_est": "3-4 weeks",
       "target_method": "Fib 1.0 + Measured Move + Resistance (2x) + Fib 1.272",
-      "outcome": "ACTIVE",
-      "exit_price": 129.01,
-      "exit_date": "2026-12-23",
-      "days_held": 4,
-      "return_pct": -2.12,
+      "outcome": "SL_HIT",
+      "exit_price": 126.49,
+      "exit_date": "2026-12-24",
+      "days_held": 5,
+      "return_pct": -4.03,
       "max_gain_pct": 1.92,
-      "max_drawdown_pct": -2.95,
+      "max_drawdown_pct": -4.23,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
-      "period_to_sl_days": null,
-      "period_total_days": 4,
+      "period_to_sl_days": 5,
+      "period_total_days": 5,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "INDUSINDBK_2026-12-17",
@@ -4043,18 +3851,18 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "Weekly R1 + Vol Profile + 52W High + Weekly R2",
       "outcome": "ACTIVE",
-      "exit_price": 993.35,
-      "exit_date": "2026-12-23",
-      "days_held": 4,
-      "return_pct": 0.93,
-      "max_gain_pct": 3.18,
+      "exit_price": 1015.2,
+      "exit_date": "2026-12-24",
+      "days_held": 5,
+      "return_pct": 3.15,
+      "max_gain_pct": 4.62,
       "max_drawdown_pct": -2.25,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 4,
+      "period_total_days": 5,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "ZYDUSLIFE_2026-12-17",
@@ -4069,18 +3877,18 @@
       "hold_period_est": "3-4 weeks",
       "target_method": "52W High + Weekly R3",
       "outcome": "ACTIVE",
-      "exit_price": 1331.5,
-      "exit_date": "2026-12-23",
-      "days_held": 4,
-      "return_pct": 0.04,
+      "exit_price": 1310.2,
+      "exit_date": "2026-12-24",
+      "days_held": 5,
+      "return_pct": -1.56,
       "max_gain_pct": 1.43,
-      "max_drawdown_pct": -1.42,
+      "max_drawdown_pct": -1.56,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 4,
+      "period_total_days": 5,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "IPCALAB_2026-12-17",
@@ -4094,19 +3902,19 @@
       "regime": "BULLISH (risk-on)",
       "hold_period_est": "2-3 weeks",
       "target_method": "Weekly R2 + Vol Profile + Weekly R3 + Fib 1.272",
-      "outcome": "ACTIVE",
-      "exit_price": 1801.0,
-      "exit_date": "2026-12-23",
-      "days_held": 4,
-      "return_pct": -4.4,
+      "outcome": "SL_HIT",
+      "exit_price": 1786.18,
+      "exit_date": "2026-12-24",
+      "days_held": 5,
+      "return_pct": -5.18,
       "max_gain_pct": 0.49,
-      "max_drawdown_pct": -5.06,
+      "max_drawdown_pct": -5.4,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
-      "period_to_sl_days": null,
-      "period_total_days": 4,
+      "period_to_sl_days": 5,
+      "period_total_days": 5,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "SONACOMS_2026-12-17",
@@ -4121,18 +3929,18 @@
       "hold_period_est": "3-4 weeks",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 978.8,
-      "exit_date": "2026-12-23",
-      "days_held": 4,
-      "return_pct": -2.09,
+      "exit_price": 973.95,
+      "exit_date": "2026-12-24",
+      "days_held": 5,
+      "return_pct": -2.57,
       "max_gain_pct": 0.73,
       "max_drawdown_pct": -3.83,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 4,
+      "period_total_days": 5,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "BIOCON_2026-12-17",
@@ -4147,18 +3955,18 @@
       "hold_period_est": "3-5 days",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 427.5,
-      "exit_date": "2026-12-23",
-      "days_held": 4,
-      "return_pct": -0.55,
+      "exit_price": 418.9,
+      "exit_date": "2026-12-24",
+      "days_held": 5,
+      "return_pct": -2.55,
       "max_gain_pct": 1.71,
-      "max_drawdown_pct": -1.4,
+      "max_drawdown_pct": -2.66,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 4,
+      "period_total_days": 5,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "ALKEM_2026-12-18",
@@ -4184,7 +3992,7 @@
       "period_to_sl_days": 1,
       "period_total_days": 1,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "POLYMED_2026-12-18",
@@ -4199,18 +4007,18 @@
       "hold_period_est": "3-4 weeks",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 2001.3,
-      "exit_date": "2026-12-23",
-      "days_held": 3,
-      "return_pct": 8.76,
+      "exit_price": 1970.3,
+      "exit_date": "2026-12-24",
+      "days_held": 4,
+      "return_pct": 7.08,
       "max_gain_pct": 9.25,
       "max_drawdown_pct": -0.85,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 3,
+      "period_total_days": 4,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "BIOCON_2026-12-18",
@@ -4224,19 +4032,19 @@
       "regime": "BULLISH (risk-on)",
       "hold_period_est": "3-5 days",
       "target_method": "Fib 1.618 + Weekly R3 + Fib 2.0 + Fib 2.618",
-      "outcome": "ACTIVE",
-      "exit_price": 427.5,
-      "exit_date": "2026-12-23",
-      "days_held": 3,
-      "return_pct": -1.72,
+      "outcome": "SL_HIT",
+      "exit_price": 419.11,
+      "exit_date": "2026-12-24",
+      "days_held": 4,
+      "return_pct": -3.65,
       "max_gain_pct": 0.51,
-      "max_drawdown_pct": -2.56,
+      "max_drawdown_pct": -3.82,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
-      "period_to_sl_days": null,
-      "period_total_days": 3,
+      "period_to_sl_days": 4,
+      "period_total_days": 4,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "SUNPHARMA_2026-12-18",
@@ -4251,18 +4059,18 @@
       "hold_period_est": "1-2 weeks",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 2154.0,
-      "exit_date": "2026-12-23",
-      "days_held": 3,
-      "return_pct": -0.65,
+      "exit_price": 2130.5,
+      "exit_date": "2026-12-24",
+      "days_held": 4,
+      "return_pct": -1.73,
       "max_gain_pct": 0.65,
       "max_drawdown_pct": -2.01,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 3,
+      "period_total_days": 4,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "CIPLA_2026-12-18",
@@ -4288,7 +4096,7 @@
       "period_to_sl_days": 1,
       "period_total_days": 1,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "CHALET_2026-12-18",
@@ -4303,18 +4111,18 @@
       "hold_period_est": "3-4 weeks",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 938.3,
-      "exit_date": "2026-12-23",
-      "days_held": 3,
-      "return_pct": 1.97,
+      "exit_price": 926.65,
+      "exit_date": "2026-12-24",
+      "days_held": 4,
+      "return_pct": 0.7,
       "max_gain_pct": 2.7,
       "max_drawdown_pct": -2.27,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 3,
+      "period_total_days": 4,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "LUPIN_2026-12-18",
@@ -4340,7 +4148,7 @@
       "period_to_sl_days": 1,
       "period_total_days": 1,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "NATCOPHARM_2026-12-18",
@@ -4366,7 +4174,7 @@
       "period_to_sl_days": 2,
       "period_total_days": 2,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "MARICO_2026-12-18",
@@ -4381,18 +4189,18 @@
       "hold_period_est": "1-2 weeks",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 961.15,
-      "exit_date": "2026-12-23",
-      "days_held": 3,
-      "return_pct": -0.09,
+      "exit_price": 950.0,
+      "exit_date": "2026-12-24",
+      "days_held": 4,
+      "return_pct": -1.25,
       "max_gain_pct": 0.53,
       "max_drawdown_pct": -2.66,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 3,
+      "period_total_days": 4,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "DEEPAKNTR_2026-12-18",
@@ -4418,7 +4226,7 @@
       "period_to_sl_days": 2,
       "period_total_days": 2,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "ASTRAMICRO_2026-12-21",
@@ -4433,18 +4241,18 @@
       "hold_period_est": "1-2 weeks",
       "target_method": "Weekly R1 + Fib 1.272 + Weekly R2 + Fib 1.618",
       "outcome": "ACTIVE",
-      "exit_price": 1802.6,
-      "exit_date": "2026-12-23",
-      "days_held": 2,
-      "return_pct": -1.44,
-      "max_gain_pct": 0.0,
+      "exit_price": 1892.5,
+      "exit_date": "2026-12-24",
+      "days_held": 3,
+      "return_pct": 3.48,
+      "max_gain_pct": 4.06,
       "max_drawdown_pct": -5.13,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 2,
+      "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "METROPOLIS_2026-12-21",
@@ -4458,19 +4266,19 @@
       "regime": "BULLISH (risk-on)",
       "hold_period_est": "5-8 days",
       "target_method": "R:R 1:2",
-      "outcome": "ACTIVE",
-      "exit_price": 662.0,
-      "exit_date": "2026-12-23",
-      "days_held": 2,
-      "return_pct": -0.35,
+      "outcome": "SL_HIT",
+      "exit_price": 634.57,
+      "exit_date": "2026-12-24",
+      "days_held": 3,
+      "return_pct": -4.48,
       "max_gain_pct": 1.45,
-      "max_drawdown_pct": -2.49,
+      "max_drawdown_pct": -5.92,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
-      "period_to_sl_days": null,
-      "period_total_days": 2,
+      "period_to_sl_days": 3,
+      "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "CHALET_2026-12-21",
@@ -4485,18 +4293,18 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "52W High + Weekly R1 + Weekly R2 + Fib 1.0",
       "outcome": "ACTIVE",
-      "exit_price": 938.3,
-      "exit_date": "2026-12-23",
-      "days_held": 2,
-      "return_pct": 2.12,
+      "exit_price": 926.65,
+      "exit_date": "2026-12-24",
+      "days_held": 3,
+      "return_pct": 0.85,
       "max_gain_pct": 2.85,
       "max_drawdown_pct": -1.87,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 2,
+      "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "AUROPHARMA_2026-12-21",
@@ -4511,18 +4319,18 @@
       "hold_period_est": "1-2 weeks",
       "target_method": "Weekly R1 + 52W High + Weekly R2 + Fib 1.272",
       "outcome": "ACTIVE",
-      "exit_price": 1938.0,
-      "exit_date": "2026-12-23",
-      "days_held": 2,
-      "return_pct": -0.5,
+      "exit_price": 1928.5,
+      "exit_date": "2026-12-24",
+      "days_held": 3,
+      "return_pct": -0.99,
       "max_gain_pct": 1.04,
-      "max_drawdown_pct": -1.39,
+      "max_drawdown_pct": -1.58,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 2,
+      "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "CROMPTON_2026-12-21",
@@ -4537,18 +4345,18 @@
       "hold_period_est": "3-4 weeks",
       "target_method": "52W High + Weekly R2 + Fib 2.0 + Weekly R3",
       "outcome": "ACTIVE",
-      "exit_price": 219.19,
-      "exit_date": "2026-12-23",
-      "days_held": 2,
-      "return_pct": -2.72,
+      "exit_price": 216.0,
+      "exit_date": "2026-12-24",
+      "days_held": 3,
+      "return_pct": -4.14,
       "max_gain_pct": 0.52,
-      "max_drawdown_pct": -3.91,
+      "max_drawdown_pct": -4.58,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 2,
+      "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "PARAS_2026-12-21",
@@ -4563,18 +4371,18 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "Weekly R2 + 52W High + Fib 1.0 + Weekly R3",
       "outcome": "ACTIVE",
-      "exit_price": 1622.0,
-      "exit_date": "2026-12-23",
-      "days_held": 2,
-      "return_pct": 0.85,
+      "exit_price": 1577.0,
+      "exit_date": "2026-12-24",
+      "days_held": 3,
+      "return_pct": -1.95,
       "max_gain_pct": 3.33,
       "max_drawdown_pct": -2.74,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 2,
+      "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "SASKEN_2026-12-21",
@@ -4600,7 +4408,7 @@
       "period_to_sl_days": 2,
       "period_total_days": 2,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "GLENMARK_2026-12-21",
@@ -4615,18 +4423,18 @@
       "hold_period_est": "5-8 days",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 3329.3,
-      "exit_date": "2026-12-23",
-      "days_held": 2,
-      "return_pct": 1.0,
+      "exit_price": 3292.8,
+      "exit_date": "2026-12-24",
+      "days_held": 3,
+      "return_pct": -0.11,
       "max_gain_pct": 1.78,
       "max_drawdown_pct": -0.8,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 2,
+      "period_total_days": 3,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "FSL_2026-12-22",
@@ -4641,18 +4449,18 @@
       "hold_period_est": "3-4 weeks",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 300.45,
-      "exit_date": "2026-12-23",
-      "days_held": 1,
-      "return_pct": -1.49,
+      "exit_price": 292.9,
+      "exit_date": "2026-12-24",
+      "days_held": 2,
+      "return_pct": -3.97,
       "max_gain_pct": 1.69,
-      "max_drawdown_pct": -2.07,
+      "max_drawdown_pct": -4.25,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 1,
+      "period_total_days": 2,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "LAURUSLABS_2026-12-22",
@@ -4667,18 +4475,18 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "Fib 1.272 + Weekly R2 + Weekly R3 + Fib 1.618",
       "outcome": "ACTIVE",
-      "exit_price": 2881.3,
-      "exit_date": "2026-12-23",
-      "days_held": 1,
-      "return_pct": 0.88,
-      "max_gain_pct": 1.46,
+      "exit_price": 2916.0,
+      "exit_date": "2026-12-24",
+      "days_held": 2,
+      "return_pct": 2.09,
+      "max_gain_pct": 2.63,
       "max_drawdown_pct": -0.96,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 1,
+      "period_total_days": 2,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "STARHEALTH_2026-12-22",
@@ -4693,18 +4501,18 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "52W High + Weekly R1 + Fib 1.0 + Weekly R2",
       "outcome": "ACTIVE",
-      "exit_price": 635.9,
-      "exit_date": "2026-12-23",
-      "days_held": 1,
-      "return_pct": -0.11,
+      "exit_price": 639.75,
+      "exit_date": "2026-12-24",
+      "days_held": 2,
+      "return_pct": 0.49,
       "max_gain_pct": 1.16,
       "max_drawdown_pct": -1.28,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 1,
+      "period_total_days": 2,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "LTTS_2026-12-22",
@@ -4719,18 +4527,18 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 4694.1,
-      "exit_date": "2026-12-23",
-      "days_held": 1,
-      "return_pct": -0.38,
+      "exit_price": 4543.8,
+      "exit_date": "2026-12-24",
+      "days_held": 2,
+      "return_pct": -3.57,
       "max_gain_pct": 1.19,
-      "max_drawdown_pct": -1.29,
+      "max_drawdown_pct": -4.04,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 1,
+      "period_total_days": 2,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "AUROPHARMA_2026-12-22",
@@ -4745,18 +4553,18 @@
       "hold_period_est": "1-2 weeks",
       "target_method": "52W High + Weekly R2 + Fib 1.272 + Weekly R3",
       "outcome": "ACTIVE",
-      "exit_price": 1938.0,
-      "exit_date": "2026-12-23",
-      "days_held": 1,
-      "return_pct": -0.86,
+      "exit_price": 1928.5,
+      "exit_date": "2026-12-24",
+      "days_held": 2,
+      "return_pct": -1.35,
       "max_gain_pct": 0.16,
-      "max_drawdown_pct": -1.74,
+      "max_drawdown_pct": -1.93,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
-      "period_total_days": 1,
+      "period_total_days": 2,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "LUMAXTECH_2026-12-23",
@@ -4771,18 +4579,18 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 2601.75,
+      "exit_price": 2594.8,
       "exit_date": "2026-12-24",
       "days_held": 1,
-      "return_pct": 0.67,
-      "max_gain_pct": 1.39,
+      "return_pct": 0.4,
+      "max_gain_pct": 1.56,
       "max_drawdown_pct": -0.75,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
       "period_total_days": 1,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "CYIENTDLM_2026-12-23",
@@ -4797,18 +4605,18 @@
       "hold_period_est": "5-8 days",
       "target_method": "Weekly R3 + Vol Profile + Fib 1.618 + 52W High",
       "outcome": "ACTIVE",
-      "exit_price": 931.8,
+      "exit_price": 931.2,
       "exit_date": "2026-12-24",
       "days_held": 1,
-      "return_pct": -2.73,
-      "max_gain_pct": 2.25,
-      "max_drawdown_pct": -3.4,
+      "return_pct": -2.8,
+      "max_gain_pct": 0.94,
+      "max_drawdown_pct": -3.39,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
       "period_total_days": 1,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "FORTIS_2026-12-23",
@@ -4823,18 +4631,18 @@
       "hold_period_est": "5-8 days",
       "target_method": "52W High + Fib 1.0 + Weekly R1 + Weekly R2",
       "outcome": "ACTIVE",
-      "exit_price": 908.0,
+      "exit_price": 907.6,
       "exit_date": "2026-12-24",
       "days_held": 1,
-      "return_pct": 0.15,
-      "max_gain_pct": 2.73,
-      "max_drawdown_pct": -0.22,
+      "return_pct": 0.11,
+      "max_gain_pct": 2.8,
+      "max_drawdown_pct": -0.34,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
       "period_total_days": 1,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "CHALET_2026-12-23",
@@ -4849,18 +4657,18 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "52W High + Weekly R2 + Fib 1.0 + Measured Move",
       "outcome": "ACTIVE",
-      "exit_price": 925.6,
+      "exit_price": 926.65,
       "exit_date": "2026-12-24",
       "days_held": 1,
-      "return_pct": -1.18,
-      "max_gain_pct": 0.89,
+      "return_pct": -1.07,
+      "max_gain_pct": 0.88,
       "max_drawdown_pct": -1.56,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
       "period_total_days": 1,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "BOSCHLTD_2026-12-23",
@@ -4886,7 +4694,7 @@
       "period_to_sl_days": 1,
       "period_total_days": 1,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "LTTS_2026-12-23",
@@ -4901,18 +4709,18 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "R:R 1:2",
       "outcome": "ACTIVE",
-      "exit_price": 4546.5,
+      "exit_price": 4543.8,
       "exit_date": "2026-12-24",
       "days_held": 1,
-      "return_pct": -3.2,
+      "return_pct": -3.26,
       "max_gain_pct": 0.0,
-      "max_drawdown_pct": -3.7,
+      "max_drawdown_pct": -3.73,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
       "period_total_days": 1,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "ECLERX_2026-12-23",
@@ -4927,18 +4735,18 @@
       "hold_period_est": "3-4 weeks",
       "target_method": "Fib 1.272 + Fib 1.618 + Fib 2.0",
       "outcome": "ACTIVE",
-      "exit_price": 1626.35,
+      "exit_price": 1630.5,
       "exit_date": "2026-12-24",
       "days_held": 1,
-      "return_pct": -1.33,
-      "max_gain_pct": 1.42,
-      "max_drawdown_pct": -2.53,
+      "return_pct": -1.08,
+      "max_gain_pct": 1.55,
+      "max_drawdown_pct": -2.6,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
       "period_total_days": 1,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "SANOFI_2026-12-23",
@@ -4953,18 +4761,18 @@
       "hold_period_est": "2-3 weeks",
       "target_method": "Vol Profile + Weekly R1 + 52W High + Resistance (2x)",
       "outcome": "ACTIVE",
-      "exit_price": 3339.15,
+      "exit_price": 3341.9,
       "exit_date": "2026-12-24",
       "days_held": 1,
-      "return_pct": -0.38,
-      "max_gain_pct": 0.15,
-      "max_drawdown_pct": -0.81,
+      "return_pct": -0.3,
+      "max_gain_pct": 0.22,
+      "max_drawdown_pct": -0.98,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
       "period_total_days": 1,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "POLYMED_2026-12-23",
@@ -4979,18 +4787,18 @@
       "hold_period_est": "1-2 weeks",
       "target_method": "Fib 2.0 + Weekly R2 + Fib 2.618 + Weekly R3",
       "outcome": "ACTIVE",
-      "exit_price": 1972.3,
+      "exit_price": 1970.3,
       "exit_date": "2026-12-24",
       "days_held": 1,
-      "return_pct": -1.48,
-      "max_gain_pct": 3.4,
-      "max_drawdown_pct": -2.29,
+      "return_pct": -1.58,
+      "max_gain_pct": 0.4,
+      "max_drawdown_pct": -2.32,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
       "period_total_days": 1,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "ASTRAMICRO_2026-12-23",
@@ -5005,18 +4813,18 @@
       "hold_period_est": "5-8 days",
       "target_method": "Vol Profile + 52W High + Fib 1.0 + Resistance (2x)",
       "outcome": "ACTIVE",
-      "exit_price": 1892.1,
+      "exit_price": 1892.5,
       "exit_date": "2026-12-24",
       "days_held": 1,
-      "return_pct": 5.0,
-      "max_gain_pct": 5.72,
-      "max_drawdown_pct": -0.71,
+      "return_pct": 5.02,
+      "max_gain_pct": 5.61,
+      "max_drawdown_pct": -0.72,
       "period_to_t1_days": null,
       "period_to_t2_days": null,
       "period_to_sl_days": null,
       "period_total_days": 1,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "ASTRAMICRO_2026-12-24",
@@ -5027,16 +4835,22 @@
       "sl": 1792.31,
       "target1": 2050.54,
       "target2": 2153.83,
-      "outcome": "ACTIVE",
-      "days_held": 0,
-      "return_pct": 0,
-      "exit_price": 1895.6,
-      "exit_date": "2026-12-24",
       "regime": "BULLISH (risk-on)",
       "hold_period_est": "1-2 weeks",
       "target_method": "Fib 1.618 + Weekly R3 + Fib 2.0 + Fib 2.618",
+      "outcome": "SL_HIT",
+      "exit_price": 1792.31,
+      "exit_date": "2026-12-24",
+      "days_held": 1,
+      "return_pct": -5.45,
+      "max_gain_pct": 0.4,
+      "max_drawdown_pct": -5.62,
+      "period_to_t1_days": null,
+      "period_to_t2_days": null,
+      "period_to_sl_days": 1,
+      "period_total_days": 1,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "VINATIORGA_2026-12-24",
@@ -5047,16 +4861,22 @@
       "sl": 1118.45,
       "target1": 1255.08,
       "target2": 1309.73,
-      "outcome": "ACTIVE",
-      "days_held": 0,
-      "return_pct": 0,
-      "exit_price": 1173.1,
-      "exit_date": "2026-12-24",
       "regime": "BULLISH (risk-on)",
       "hold_period_est": "2-3 weeks",
       "target_method": "Fib 2.618 + 52W High + Weekly R2 + Weekly R3",
+      "outcome": "ACTIVE",
+      "exit_price": 1171.1,
+      "exit_date": "2026-12-24",
+      "days_held": 1,
+      "return_pct": -0.17,
+      "max_gain_pct": 0.33,
+      "max_drawdown_pct": -4.44,
+      "period_to_t1_days": null,
+      "period_to_t2_days": null,
+      "period_to_sl_days": null,
+      "period_total_days": 1,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "LAURUSLABS_2026-12-24",
@@ -5067,16 +4887,22 @@
       "sl": 2789.59,
       "target1": 3111.61,
       "target2": 3194.16,
-      "outcome": "ACTIVE",
-      "days_held": 0,
-      "return_pct": 0,
-      "exit_price": 2918.4,
-      "exit_date": "2026-12-24",
       "regime": "BULLISH (risk-on)",
       "hold_period_est": "2-3 weeks",
       "target_method": "Weekly R3 + Fib 1.0 + Measured Move + Fib 1.272",
+      "outcome": "ACTIVE",
+      "exit_price": 2916.0,
+      "exit_date": "2026-12-24",
+      "days_held": 1,
+      "return_pct": -0.08,
+      "max_gain_pct": 0.44,
+      "max_drawdown_pct": -1.61,
+      "period_to_t1_days": null,
+      "period_to_t2_days": null,
+      "period_to_sl_days": null,
+      "period_total_days": 1,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     },
     {
       "key": "FINEORG_2026-12-24",
@@ -5087,16 +4913,82 @@
       "sl": 6782.4,
       "target1": 7660.36,
       "target2": 8164.72,
-      "outcome": "ACTIVE",
-      "days_held": 0,
-      "return_pct": 0,
-      "exit_price": 7156.0,
-      "exit_date": "2026-12-24",
       "regime": "BULLISH (risk-on)",
       "hold_period_est": "3-5 days",
       "target_method": "52W High",
+      "outcome": "SL_HIT",
+      "exit_price": 6782.4,
+      "exit_date": "2026-12-24",
+      "days_held": 1,
+      "return_pct": -5.22,
+      "max_gain_pct": 3.41,
+      "max_drawdown_pct": -7.56,
+      "period_to_t1_days": null,
+      "period_to_t2_days": null,
+      "period_to_sl_days": 1,
+      "period_total_days": 1,
       "scanner_type": "pro",
-      "last_evaluated_date": "2026-12-24T11:02:04.581118"
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
+    },
+    {
+      "key": "ASTRAMICRO_2026-12-25",
+      "symbol": "ASTRAMICRO",
+      "scan_date": "2026-12-25",
+      "score": 71,
+      "entry": 1892.5,
+      "sl": 1789.21,
+      "target1": 2099.09,
+      "target2": 2202.38,
+      "outcome": "ACTIVE",
+      "days_held": 0,
+      "return_pct": 0,
+      "exit_price": 1892.5,
+      "exit_date": "2026-12-25",
+      "regime": "BULLISH (risk-on)",
+      "hold_period_est": "1-2 weeks",
+      "target_method": "R:R 1:2",
+      "scanner_type": "pro",
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
+    },
+    {
+      "key": "FINEORG_2026-12-25",
+      "symbol": "FINEORG",
+      "scan_date": "2026-12-25",
+      "score": 65,
+      "entry": 7271.5,
+      "sl": 6897.9,
+      "target1": 7943.98,
+      "target2": 8280.22,
+      "outcome": "ACTIVE",
+      "days_held": 0,
+      "return_pct": 0,
+      "exit_price": 7271.5,
+      "exit_date": "2026-12-25",
+      "regime": "BULLISH (risk-on)",
+      "hold_period_est": "3-5 days",
+      "target_method": "R:R 1:2",
+      "scanner_type": "pro",
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
+    },
+    {
+      "key": "LAURUSLABS_2026-12-25",
+      "symbol": "LAURUSLABS",
+      "scan_date": "2026-12-25",
+      "score": 63,
+      "entry": 2916.0,
+      "sl": 2787.19,
+      "target1": 3173.61,
+      "target2": 3302.42,
+      "outcome": "ACTIVE",
+      "days_held": 0,
+      "return_pct": 0,
+      "exit_price": 2916.0,
+      "exit_date": "2026-12-25",
+      "regime": "BULLISH (risk-on)",
+      "hold_period_est": "3-4 weeks",
+      "target_method": "R:R 1:2",
+      "scanner_type": "pro",
+      "last_evaluated_date": "2026-12-25T11:01:48.494216"
     }
   ]
 }
