@@ -1,0 +1,44 @@
+============================================================
+QUANTEX PRO SCANNER — 2026-12-28 at 09:48 AM IST
+Regime: BULLISH (risk-on) | VIX: 12.94 | Min Score: 60
+Qualified: 7 stocks | Top 10 below
+============================================================
+
+1. LUMAXTECH -- Score: 73/100
+   Entry: 2722.30 | SL: 2560.86 | T1: 2964.46 | T2: 2982.03 | RR: 1:1.5
+   Tr:20 Mo:13 Vo:17 PA:8 RS:8 SM:7 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 35 (Strong Trend), ADX Rising, MACD Fresh Crossover, Vol Surge 4.1x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 43%
+
+2. EXIDEIND -- Score: 70/100
+   Entry: 414.50 | SL: 398.27 | T1: 438.85 | T2: 439.17 | RR: 1:1.5
+   Tr:16 Mo:15 Vo:8 PA:13 RS:8 SM:10 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, ADX 27 (Strong Trend), ADX Rising, RSI 65 (Power Zone), MACD Bullish, Strong Delivery (Close near High), 20-Day Breakout, Hammer, Strong RS vs Nifty, Institutional Accumulation, Delivery 43%
+
+3. VINATIORGA -- Score: 70/100
+   Entry: 1229.00 | SL: 1167.61 | T1: 1321.09 | T2: 1382.48 | RR: 1:1.5
+   Tr:18 Mo:18 Vo:9 PA:8 RS:8 SM:9 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 21 (Trending), ADX Rising, RSI 66 (Power Zone), MACD Fresh Crossover, Vol Surge 7.7x, 20-Day Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 56% (Solid)
+
+4. FINEORG -- Score: 69/100
+   Entry: 7625.00 | SL: 7213.59 | T1: 8365.54 | T2: 8735.81 | RR: 1:1.8
+   Tr:20 Mo:9 Vo:17 PA:8 RS:8 SM:7 MTF:0
+   Hold: 3-5 days | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 49 (Strong Trend), ADX Rising, MACD Fresh Crossover, Vol Surge 3.8x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 43%
+
+5. SONACOMS -- Score: 65/100
+   Entry: 1000.10 | SL: 961.67 | T1: 1057.74 | T2: 1058.73 | RR: 1:1.5
+   Tr:20 Mo:11 Vo:17 PA:4 RS:8 SM:5 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 25 (Strong Trend), RSI 63 (Power Zone), Vol Surge 2.0x, Strong Delivery (Close near High), Near Breakout, Strong RS vs Nifty, Delivery 53% (Solid)
+
+6. METROPOLIS -- Score: 64/100
+   Entry: 662.65 | SL: 629.45 | T1: 729.04 | T2: 762.24 | RR: 1:2.0
+   Tr:20 Mo:15 Vo:8 PA:4 RS:12 SM:5 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 41 (Strong Trend), RSI 65 (Power Zone), MACD Bullish, Strong Delivery (Close near High), Near Breakout, Strong RS vs Nifty, Sector Top 3: PHARMA, Delivery 51% (Solid)
+
+7. CHALET -- Score: 60/100
+   Entry: 940.55 | SL: 903.67 | T1: 1014.31 | T2: 1051.18 | RR: 1:2.0
+   Tr:20 Mo:10 Vo:4 PA:9 RS:8 SM:9 MTF:0
+   Hold: 1-2 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 37 (Strong Trend), ADX Rising, MACD Bullish, Near Breakout, Bullish Engulfing, Strong RS vs Nifty, Consistent Buying, Delivery 54% (Solid)
+
+
+────────────────────────────────────────────────────────────
+
