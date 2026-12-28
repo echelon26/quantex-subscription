@@ -1,31 +1,5 @@
 [
   {
-    "date": "Mon, 24 Aug 2026",
-    "fear_greed": 60.4,
-    "fear_greed_prev": null,
-    "fear_greed_label": "Greed",
-    "gift_nifty": 24252.0,
-    "nifty": 24252.0,
-    "sensex": 77540.83,
-    "bank_nifty": 57761.95,
-    "vix": 11.2,
-    "top_gainers": [
-      "WELCORP",
-      "URBANCO",
-      "JBMA",
-      "JINDALSAW",
-      "NCC"
-    ],
-    "top_losers": [
-      "HSCL",
-      "BALRAMCHIN",
-      "BRITANNIA",
-      "GLAXO",
-      "SUMICHEM"
-    ],
-    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-08-24.pdf"
-  },
-  {
     "date": "Tue, 25 Aug 2026",
     "fear_greed": 58.4,
     "fear_greed_prev": null,
@@ -2338,5 +2312,31 @@
       "DOMS"
     ],
     "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-25.pdf"
+  },
+  {
+    "date": "Mon, 28 Dec 2026",
+    "fear_greed": 59.7,
+    "fear_greed_prev": null,
+    "fear_greed_label": "Neutral",
+    "gift_nifty": 25280.4,
+    "nifty": 25280.4,
+    "sensex": 82179.2,
+    "bank_nifty": 62977.1,
+    "vix": 12.66,
+    "top_gainers": [
+      "JUBLINGREA",
+      "GMDCLTD",
+      "YESBANK",
+      "HOMEFIRST",
+      "MMTC"
+    ],
+    "top_losers": [
+      "BOSCHLTD",
+      "SJVN",
+      "OLECTRA",
+      "BBOX",
+      "LODHA"
+    ],
+    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-28.pdf"
   }
 ]
