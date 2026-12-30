@@ -1,31 +1,5 @@
 [
   {
-    "date": "Wed, 26 Aug 2026",
-    "fear_greed": 66.0,
-    "fear_greed_prev": null,
-    "fear_greed_label": "Greed",
-    "gift_nifty": 24334.55,
-    "nifty": 24334.55,
-    "sensex": 77656.09,
-    "bank_nifty": 57514.2,
-    "vix": 11.08,
-    "top_gainers": [
-      "IDEA",
-      "CYIENT",
-      "PARADEEP",
-      "PAYTM",
-      "ANGELONE"
-    ],
-    "top_losers": [
-      "HINDCOPPER",
-      "AEGISLOG",
-      "BALRAMCHIN",
-      "IIFL",
-      "DATAPATTNS"
-    ],
-    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-08-26.pdf"
-  },
-  {
     "date": "Thu, 27 Aug 2026",
     "fear_greed": 59.4,
     "fear_greed_prev": null,
@@ -2338,5 +2312,31 @@
       "LODHA"
     ],
     "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-29.pdf"
+  },
+  {
+    "date": "Wed, 30 Dec 2026",
+    "fear_greed": 64.4,
+    "fear_greed_prev": null,
+    "fear_greed_label": "Greed",
+    "gift_nifty": 25390.65,
+    "nifty": 25390.65,
+    "sensex": 82519.08,
+    "bank_nifty": 63391.75,
+    "vix": 12.95,
+    "top_gainers": [
+      "TENNIND",
+      "YESBANK",
+      "TEJASNET",
+      "HEGAM",
+      "ENDURANCE"
+    ],
+    "top_losers": [
+      "CUPID",
+      "JBMA",
+      "CYIENT",
+      "BOSCHLTD",
+      "TTML"
+    ],
+    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-30.pdf"
   }
 ]
