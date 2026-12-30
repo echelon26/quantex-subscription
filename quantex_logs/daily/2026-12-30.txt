@@ -1,0 +1,49 @@
+============================================================
+QUANTEX PRO SCANNER — 2026-12-30 at 09:48 AM IST
+Regime: BULLISH (risk-on) | VIX: 13.40 | Min Score: 60
+Qualified: 8 stocks | Top 10 below
+============================================================
+
+1. SONACOMS -- Score: 81/100
+   Entry: 1026.95 | SL: 988.52 | T1: 1124.18 | T2: 1173.38 | RR: 1:2.5
+   Tr:20 Mo:18 Vo:17 PA:8 RS:8 SM:10 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 27 (Strong Trend), ADX Rising, RSI 68 (Power Zone), MACD Fresh Crossover, Vol Surge 2.3x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Institutional Accumulation, Delivery 50%
+
+2. PETRONET -- Score: 73/100
+   Entry: 345.45 | SL: 333.52 | T1: 363.35 | T2: 366.83 | RR: 1:1.5
+   Tr:20 Mo:11 Vo:17 PA:5 RS:10 SM:10 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 30 (Strong Trend), ADX Rising, RSI 60 (Power Zone), Vol Surge 2.1x, Strong Delivery (Close near High), Bullish Engulfing, Strong RS vs Nifty, Institutional Accumulation, Delivery 54% (Solid)
+
+3. PHOENIXLTD -- Score: 68/100
+   Entry: 2449.20 | SL: 2330.46 | T1: 2627.30 | T2: 2746.04 | RR: 1:1.5
+   Tr:20 Mo:18 Vo:17 PA:0 RS:8 SM:5 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 36 (Strong Trend), ADX Rising, RSI 67 (Power Zone), MACD Fresh Crossover, Vol Surge 3.7x, Strong Delivery (Close near High), Strong RS vs Nifty, Delivery 59% (Solid)
+
+4. JMFINANCIL -- Score: 65/100
+   Entry: 110.96 | SL: 106.40 | T1: 117.79 | T2: 118.77 | RR: 1:1.5
+   Tr:13 Mo:18 Vo:13 PA:4 RS:8 SM:9 MTF:0
+   Hold: 2-3 weeks | Signals: Supertrend Bullish, ADX 31 (Strong Trend), RSI 56 (Power Zone), MACD Fresh Crossover, Vol Surge 2.1x, Near Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 54% (Solid)
+
+5. BIOCON -- Score: 64/100
+   Entry: 435.80 | SL: 420.02 | T1: 467.36 | T2: 483.14 | RR: 1:2.0
+   Tr:20 Mo:10 Vo:12 PA:4 RS:8 SM:10 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 44 (Strong Trend), ADX Rising, MACD Bullish, Strong Delivery (Close near High), Near Breakout, Strong RS vs Nifty, Institutional Accumulation, Delivery 50%
+
+6. FLUOROCHEM -- Score: 64/100
+   Entry: 5574.60 | SL: 5394.17 | T1: 5845.25 | T2: 5888.85 | RR: 1:1.5
+   Tr:20 Mo:11 Vo:17 PA:5 RS:8 SM:3 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 36 (Strong Trend), RSI 59 (Power Zone), Vol Surge 6.3x, Strong Delivery (Close near High), Bullish Engulfing, Strong RS vs Nifty, Delivery 46%
+
+7. TORNTPOWER -- Score: 61/100
+   Entry: 1212.00 | SL: 1167.28 | T1: 1279.08 | T2: 1323.80 | RR: 1:1.5
+   Tr:12 Mo:18 Vo:9 PA:4 RS:8 SM:10 MTF:0
+   Hold: 2-3 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX Rising, RSI 59 (Power Zone), MACD Fresh Crossover, Vol Surge 2.4x, Near Breakout, Strong RS vs Nifty, Institutional Accumulation, Delivery 54% (Solid)
+
+8. IOC -- Score: 60/100
+   Entry: 145.49 | SL: 141.53 | T1: 151.43 | T2: 152.79 | RR: 1:1.5
+   Tr:18 Mo:18 Vo:0 PA:4 RS:10 SM:10 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 23 (Trending), ADX Rising, RSI 61 (Power Zone), MACD Fresh Crossover, Near Breakout, Strong RS vs Nifty, Institutional Accumulation, Delivery 59% (Solid)
+
+
+────────────────────────────────────────────────────────────
+
