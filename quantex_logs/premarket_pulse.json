@@ -1,31 +1,5 @@
 [
   {
-    "date": "Thu, 27 Aug 2026",
-    "fear_greed": 59.4,
-    "fear_greed_prev": null,
-    "fear_greed_label": "Neutral",
-    "gift_nifty": 24207.75,
-    "nifty": 24207.75,
-    "sensex": 77472.94,
-    "bank_nifty": 57783.75,
-    "vix": 10.57,
-    "top_gainers": [
-      "SBFC",
-      "JINDALSAW",
-      "IDBI",
-      "CYIENT",
-      "CGCL"
-    ],
-    "top_losers": [
-      "IIFL",
-      "VBL",
-      "REDINGTON",
-      "GROWW",
-      "JUBLFOOD"
-    ],
-    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-08-27.pdf"
-  },
-  {
     "date": "Fri, 28 Aug 2026",
     "fear_greed": 55.0,
     "fear_greed_prev": null,
@@ -2338,5 +2312,31 @@
       "TTML"
     ],
     "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-30.pdf"
+  },
+  {
+    "date": "Thu, 31 Dec 2026",
+    "fear_greed": 59.3,
+    "fear_greed_prev": null,
+    "fear_greed_label": "Neutral",
+    "gift_nifty": 25274.85,
+    "nifty": 25274.85,
+    "sensex": 82181.98,
+    "bank_nifty": 62849.75,
+    "vix": 13.1,
+    "top_gainers": [
+      "EMAMILTD",
+      "FRACTAL",
+      "HUDCO",
+      "VEDPOWER",
+      "TEGA"
+    ],
+    "top_losers": [
+      "INOXWIND",
+      "KAYNES",
+      "FLUOROCHEM",
+      "ECLERX",
+      "FIRSTCRY"
+    ],
+    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-31.pdf"
   }
 ]
