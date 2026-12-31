@@ -78894,5 +78894,187 @@
         "est_days_to_t1": 5.6
       }
     ]
+  },
+  {
+    "scan_date": "2026-12-31",
+    "scan_time": "2026-12-31T09:48:51.855461",
+    "market_regime": {
+      "regime": "bullish",
+      "min_score": 60,
+      "label": "BULLISH (risk-on)",
+      "nifty_above_50dma": true,
+      "vix": 13.352499961853027
+    },
+    "min_score_threshold": 60,
+    "total_qualified": 4,
+    "sector_rankings": {
+      "CONSUMER": 1,
+      "IT": 2,
+      "CHEMICALS": 3,
+      "POWER": 4,
+      "FINANCE": 5,
+      "ENERGY": 6,
+      "INFRA": 7,
+      "FMCG": 8,
+      "INDEX_ETF": 9,
+      "SILVER_ETF": 10,
+      "REALTY": 11,
+      "AUTO": 12,
+      "BANKING": 13,
+      "METALS": 14,
+      "PHARMA": 15,
+      "GOLD_ETF": 16,
+      "ELECTRICALS": 17,
+      "RAILWAY": 18,
+      "DEFENCE": 19
+    },
+    "top_10": [
+      {
+        "symbol": "ICICIGI",
+        "score": 77,
+        "breakdown": {
+          "Trend": 16,
+          "Momentum": 18,
+          "Volume": 17,
+          "Price Action": 8,
+          "Relative Strength": 8,
+          "Smart Money": 10,
+          "Multi-Timeframe": 0
+        },
+        "signals": [
+          "EMA Stacked Bullish",
+          "Supertrend Bullish",
+          "ADX Rising",
+          "RSI 63 (Power Zone)",
+          "MACD Fresh Crossover",
+          "Vol Surge 2.1x",
+          "Strong Delivery (Close near High)",
+          "20-Day Breakout",
+          "Strong RS vs Nifty",
+          "Institutional Accumulation",
+          "Delivery 60% (Solid)"
+        ],
+        "entry": 1739.9,
+        "sl": 1683.38,
+        "target1": 1824.69,
+        "target2": 1830.69,
+        "hold_period": "3-4 weeks",
+        "cmp": 1739.9,
+        "delivery_today": null,
+        "delivery_avg10": 59.50500000000001,
+        "target3": 1880.2,
+        "target_method": "52W High + Resistance (2x) + Fib 1.272 + Fib 1.618",
+        "est_days_to_t1": 19.5
+      },
+      {
+        "symbol": "TORNTPOWER",
+        "score": 74,
+        "breakdown": {
+          "Trend": 14,
+          "Momentum": 15,
+          "Volume": 17,
+          "Price Action": 8,
+          "Relative Strength": 10,
+          "Smart Money": 10,
+          "Multi-Timeframe": 0
+        },
+        "signals": [
+          "EMA Stacked Bullish",
+          "Supertrend Bullish",
+          "ADX Rising",
+          "RSI 66 (Power Zone)",
+          "MACD Bullish",
+          "Vol Surge 2.4x",
+          "Strong Delivery (Close near High)",
+          "20-Day Breakout",
+          "Strong RS vs Nifty",
+          "Institutional Accumulation",
+          "Delivery 55% (Solid)"
+        ],
+        "entry": 1252.4,
+        "sl": 1205.11,
+        "target1": 1323.34,
+        "target2": 1394.28,
+        "hold_period": "5-8 days",
+        "cmp": 1252.4,
+        "delivery_today": null,
+        "delivery_avg10": 55.098,
+        "target_method": "52W High + Fib 2.618",
+        "est_days_to_t1": 7.9
+      },
+      {
+        "symbol": "SONACOMS",
+        "score": 68,
+        "breakdown": {
+          "Trend": 20,
+          "Momentum": 18,
+          "Volume": 4,
+          "Price Action": 9,
+          "Relative Strength": 8,
+          "Smart Money": 9,
+          "Multi-Timeframe": 0
+        },
+        "signals": [
+          "EMA Stacked Bullish",
+          "Supertrend Bullish",
+          "ADX 28 (Strong Trend)",
+          "ADX Rising",
+          "RSI 66 (Power Zone)",
+          "MACD Fresh Crossover",
+          "Near Breakout",
+          "Hammer",
+          "Strong RS vs Nifty",
+          "Consistent Buying",
+          "Delivery 52% (Solid)"
+        ],
+        "entry": 1026.0,
+        "sl": 986.06,
+        "target1": 1105.87,
+        "target2": 1128.05,
+        "hold_period": "3-4 weeks",
+        "cmp": 1026.0,
+        "delivery_today": null,
+        "delivery_avg10": 52.40999999999999,
+        "target3": 1173.38,
+        "target_method": "R:R 1:2",
+        "est_days_to_t1": 19.1
+      },
+      {
+        "symbol": "IOC",
+        "score": 61,
+        "breakdown": {
+          "Trend": 18,
+          "Momentum": 18,
+          "Volume": 4,
+          "Price Action": 4,
+          "Relative Strength": 8,
+          "Smart Money": 9,
+          "Multi-Timeframe": 0
+        },
+        "signals": [
+          "EMA Stacked Bullish",
+          "Supertrend Bullish",
+          "ADX 24 (Trending)",
+          "ADX Rising",
+          "RSI 63 (Power Zone)",
+          "MACD Fresh Crossover",
+          "Near Breakout",
+          "Strong RS vs Nifty",
+          "Consistent Buying",
+          "Delivery 59% (Solid)"
+        ],
+        "entry": 146.68,
+        "sl": 142.69,
+        "target1": 152.66,
+        "target2": 152.79,
+        "hold_period": "5-8 days",
+        "cmp": 146.68,
+        "delivery_today": null,
+        "delivery_avg10": 58.68500000000002,
+        "target3": 156.23,
+        "target_method": "Resistance (3x) + 52W High + Weekly R3 + Fib 1.272",
+        "est_days_to_t1": 5.6
+      }
+    ]
   }
 ]

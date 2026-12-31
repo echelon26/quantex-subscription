@@ -1,0 +1,29 @@
+============================================================
+QUANTEX PRO SCANNER — 2026-12-31 at 09:48 AM IST
+Regime: BULLISH (risk-on) | VIX: 13.35 | Min Score: 60
+Qualified: 4 stocks | Top 10 below
+============================================================
+
+1. ICICIGI -- Score: 77/100
+   Entry: 1739.90 | SL: 1683.38 | T1: 1824.69 | T2: 1830.69 | RR: 1:1.5
+   Tr:16 Mo:18 Vo:17 PA:8 RS:8 SM:10 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX Rising, RSI 63 (Power Zone), MACD Fresh Crossover, Vol Surge 2.1x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Institutional Accumulation, Delivery 60% (Solid)
+
+2. TORNTPOWER -- Score: 74/100
+   Entry: 1252.40 | SL: 1205.11 | T1: 1323.34 | T2: 1394.28 | RR: 1:1.5
+   Tr:14 Mo:15 Vo:17 PA:8 RS:10 SM:10 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX Rising, RSI 66 (Power Zone), MACD Bullish, Vol Surge 2.4x, Strong Delivery (Close near High), 20-Day Breakout, Strong RS vs Nifty, Institutional Accumulation, Delivery 55% (Solid)
+
+3. SONACOMS -- Score: 68/100
+   Entry: 1026.00 | SL: 986.06 | T1: 1105.87 | T2: 1128.05 | RR: 1:2.0
+   Tr:20 Mo:18 Vo:4 PA:9 RS:8 SM:9 MTF:0
+   Hold: 3-4 weeks | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 28 (Strong Trend), ADX Rising, RSI 66 (Power Zone), MACD Fresh Crossover, Near Breakout, Hammer, Strong RS vs Nifty, Consistent Buying, Delivery 52% (Solid)
+
+4. IOC -- Score: 61/100
+   Entry: 146.68 | SL: 142.69 | T1: 152.66 | T2: 152.79 | RR: 1:1.5
+   Tr:18 Mo:18 Vo:4 PA:4 RS:8 SM:9 MTF:0
+   Hold: 5-8 days | Signals: EMA Stacked Bullish, Supertrend Bullish, ADX 24 (Trending), ADX Rising, RSI 63 (Power Zone), MACD Fresh Crossover, Near Breakout, Strong RS vs Nifty, Consistent Buying, Delivery 59% (Solid)
+
+
+────────────────────────────────────────────────────────────
+
