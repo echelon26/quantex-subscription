@@ -1,12 +1,5 @@
 [
   {
-    "scan_date": "2026-08-27",
-    "scan_time": "2026-08-27T13:37:48.427408",
-    "stocks_scanned": 500,
-    "results_found": 0,
-    "results": []
-  },
-  {
     "scan_date": "2026-08-28",
     "scan_time": "2026-08-28T13:37:34.420060",
     "stocks_scanned": 500,
@@ -5619,6 +5612,13 @@
   {
     "scan_date": "2026-12-31",
     "scan_time": "2026-12-31T13:36:22.403256",
+    "stocks_scanned": 500,
+    "results_found": 0,
+    "results": []
+  },
+  {
+    "scan_date": "2027-01-01",
+    "scan_time": "2027-01-01T13:34:36.910165",
     "stocks_scanned": 500,
     "results_found": 0,
     "results": []
