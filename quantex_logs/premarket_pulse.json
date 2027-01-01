@@ -1,31 +1,5 @@
 [
   {
-    "date": "Fri, 28 Aug 2026",
-    "fear_greed": 55.0,
-    "fear_greed_prev": null,
-    "fear_greed_label": "Neutral",
-    "gift_nifty": 24090.85,
-    "nifty": 24090.85,
-    "sensex": 76933.59,
-    "bank_nifty": 57509.95,
-    "vix": 11.07,
-    "top_gainers": [
-      "BBTC",
-      "WHIRLPOOL",
-      "NSLNISP",
-      "JINDALSAW",
-      "CYIENT"
-    ],
-    "top_losers": [
-      "MANAPPURAM",
-      "CGCL",
-      "ICICIAMC",
-      "CONCORDBIO",
-      "MUTHOOTFIN"
-    ],
-    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-08-28.pdf"
-  },
-  {
     "date": "Mon, 31 Aug 2026",
     "fear_greed": 59.0,
     "fear_greed_prev": null,
@@ -2338,5 +2312,31 @@
       "FIRSTCRY"
     ],
     "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2026-12-31.pdf"
+  },
+  {
+    "date": "Fri, 01 Jan 2027",
+    "fear_greed": 53.2,
+    "fear_greed_prev": null,
+    "fear_greed_label": "Neutral",
+    "gift_nifty": 25078.65,
+    "nifty": 25078.65,
+    "sensex": 81546.42,
+    "bank_nifty": 62653.45,
+    "vix": 13.39,
+    "top_gainers": [
+      "CPPLUS",
+      "TBOTEK",
+      "FLUOROCHEM",
+      "SUMICHEM",
+      "SYRMA"
+    ],
+    "top_losers": [
+      "PATANJALI",
+      "CUPID",
+      "KAYNES",
+      "RAILTEL",
+      "IIFL"
+    ],
+    "pdf_path": "/home/runner/work/quantex-subscription/quantex-subscription/quantex_logs/Pre-Market Report-2027-01-01.pdf"
   }
 ]
